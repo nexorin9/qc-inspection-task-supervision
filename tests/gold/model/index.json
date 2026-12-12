@@ -1,0 +1,2097 @@
+{
+  "schema_version": "1.0",
+  "meta": {
+    "title": "模型面人工金标准：缺陷归并与证据充分性",
+    "annotation_method": "两人独立标注；真实脱敏材料改写；标签为人工显式常数，未经规则或提示生成器推导",
+    "acceptance_definition": "采纳率 = 人工确认后被采纳结论数 ÷ 模型产出结论数",
+    "verdict_vocabulary": [
+      "merge/sufficient=true",
+      "merge/sufficient=false"
+    ]
+  },
+  "merge_samples": [
+    {
+      "case_id": "MERGE-P-01",
+      "group": "正向-同义归并",
+      "rule": "G9-MERGE",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": true,
+        "canonical_defect_type": "首诊责任主体未明确",
+        "clause_ref": "CS18-01-1",
+        "variant_count": 3,
+        "canonical_quote": "夜班首诊未写明各阶段责任医师"
+      },
+      "expected_basis": "spec.md §5：自由文本整改说明→结构化缺陷归并；同一问题三种措辞应合并为一项并给统一缺陷类型",
+      "note": "人工标注：三种措辞指向同一问题，归并后统一缺陷类型为「首诊责任主体未明确」",
+      "variants": [
+        {
+          "text": "夜班首诊未写明各阶段责任医师",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "交班记录未标注责任交接人",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "首诊责任分工表缺阶段责任人字段",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-P-02",
+      "group": "正向-同义归并",
+      "rule": "G9-MERGE",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": true,
+        "canonical_defect_type": "首诊医疗记录不可追溯",
+        "clause_ref": "CS18-01-3",
+        "variant_count": 3,
+        "canonical_quote": "急诊病历首页未记接诊医师交接时间"
+      },
+      "expected_basis": "spec.md §5：自由文本整改说明→结构化缺陷归并；同一问题三种措辞应合并为一项并给统一缺陷类型",
+      "note": "人工标注：三种措辞指向同一问题，归并后统一缺陷类型为「首诊医疗记录不可追溯」",
+      "variants": [
+        {
+          "text": "急诊病历首页未记接诊医师交接时间",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-3"
+        },
+        {
+          "text": "抽查病历缺首诊 timestamps",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-3"
+        },
+        {
+          "text": "无法从记录追到首诊医师",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-3"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-P-03",
+      "group": "正向-同义归并",
+      "rule": "G9-MERGE",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": true,
+        "canonical_defect_type": "抢救记录超过6小时",
+        "clause_ref": "CS18-07-4",
+        "variant_count": 3,
+        "canonical_quote": "2例抢救记录超过6小时才入病历"
+      },
+      "expected_basis": "spec.md §5：自由文本整改说明→结构化缺陷归并；同一问题三种措辞应合并为一项并给统一缺陷类型",
+      "note": "人工标注：三种措辞指向同一问题，归并后统一缺陷类型为「抢救记录超过6小时」",
+      "variants": [
+        {
+          "text": "2例抢救记录超过6小时才入病历",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-07-4"
+        },
+        {
+          "text": "抢救记录书写延迟",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-07-4"
+        },
+        {
+          "text": "抢救结束后次日才补记",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-07-4"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-P-04",
+      "group": "正向-同义归并",
+      "rule": "G9-MERGE",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": true,
+        "canonical_defect_type": "抢救记录缺主持医师审核签字",
+        "clause_ref": "CS18-07-4",
+        "variant_count": 3,
+        "canonical_quote": "主持抢救医师未审核签字"
+      },
+      "expected_basis": "spec.md §5：自由文本整改说明→结构化缺陷归并；同一问题三种措辞应合并为一项并给统一缺陷类型",
+      "note": "人工标注：三种措辞指向同一问题，归并后统一缺陷类型为「抢救记录缺主持医师审核签字」",
+      "variants": [
+        {
+          "text": "主持抢救医师未审核签字",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-07-4"
+        },
+        {
+          "text": "抢救记录无主持人签名",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-07-4"
+        },
+        {
+          "text": "缺审核医师签名栏",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-07-4"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-P-05",
+      "group": "正向-同义归并",
+      "rule": "G9-MERGE",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": true,
+        "canonical_defect_type": "急危重患者范围未成文",
+        "clause_ref": "CS18-07-1",
+        "variant_count": 3,
+        "canonical_quote": "台账未列明急危重判定范围"
+      },
+      "expected_basis": "spec.md §5：自由文本整改说明→结构化缺陷归并；同一问题三种措辞应合并为一项并给统一缺陷类型",
+      "note": "人工标注：三种措辞指向同一问题，归并后统一缺陷类型为「急危重患者范围未成文」",
+      "variants": [
+        {
+          "text": "台账未列明急危重判定范围",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-07-1"
+        },
+        {
+          "text": "仅有床位号无危重标准",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-07-1"
+        },
+        {
+          "text": "无危重患者界定文件",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-07-1"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-P-06",
+      "group": "正向-同义归并",
+      "rule": "G9-MERGE",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": true,
+        "canonical_defect_type": "手术安全核查表未纳入病历",
+        "clause_ref": "CS18-11-3",
+        "variant_count": 3,
+        "canonical_quote": "抽查病历未见核查表"
+      },
+      "expected_basis": "spec.md §5：自由文本整改说明→结构化缺陷归并；同一问题三种措辞应合并为一项并给统一缺陷类型",
+      "note": "人工标注：三种措辞指向同一问题，归并后统一缺陷类型为「手术安全核查表未纳入病历」",
+      "variants": [
+        {
+          "text": "抽查病历未见核查表",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-11-3"
+        },
+        {
+          "text": "核查表单独存放未归病历",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-11-3"
+        },
+        {
+          "text": "手术核查记录未归档",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-11-3"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-P-07",
+      "group": "正向-同义归并",
+      "rule": "G9-MERGE",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": true,
+        "canonical_defect_type": "危急值登记要素缺时间",
+        "clause_ref": "CS18-14-6",
+        "variant_count": 3,
+        "canonical_quote": "登记专册只有操作人无报告时间"
+      },
+      "expected_basis": "spec.md §5：自由文本整改说明→结构化缺陷归并；同一问题三种措辞应合并为一项并给统一缺陷类型",
+      "note": "人工标注：三种措辞指向同一问题，归并后统一缺陷类型为「危急值登记要素缺时间」",
+      "variants": [
+        {
+          "text": "登记专册只有操作人无报告时间",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-14-6"
+        },
+        {
+          "text": "危急值记录缺时间要素",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-14-6"
+        },
+        {
+          "text": "无传递时间栏",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-14-6"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-P-08",
+      "group": "正向-同义归并",
+      "rule": "G9-MERGE",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": true,
+        "canonical_defect_type": "危急值通知未闭环",
+        "clause_ref": "CS18-14-1",
+        "variant_count": 3,
+        "canonical_quote": "未见通知接收确认"
+      },
+      "expected_basis": "spec.md §5：自由文本整改说明→结构化缺陷归并；同一问题三种措辞应合并为一项并给统一缺陷类型",
+      "note": "人工标注：三种措辞指向同一问题，归并后统一缺陷类型为「危急值通知未闭环」",
+      "variants": [
+        {
+          "text": "未见通知接收确认",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-14-1"
+        },
+        {
+          "text": "报告流未回写接收人",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-14-1"
+        },
+        {
+          "text": "通知记录断链",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-14-1"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-P-09",
+      "group": "正向-同义归并",
+      "rule": "G9-MERGE",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": true,
+        "canonical_defect_type": "抗菌药物分级目录未更新",
+        "clause_ref": "CS18-16-2",
+        "variant_count": 3,
+        "canonical_quote": "目录仍为2024版未调整"
+      },
+      "expected_basis": "spec.md §5：自由文本整改说明→结构化缺陷归并；同一问题三种措辞应合并为一项并给统一缺陷类型",
+      "note": "人工标注：三种措辞指向同一问题，归并后统一缺陷类型为「抗菌药物分级目录未更新」",
+      "variants": [
+        {
+          "text": "目录仍为2024版未调整",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-16-2"
+        },
+        {
+          "text": "分级目录超期未修订",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-16-2"
+        },
+        {
+          "text": "未按口径更新授权目录",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-16-2"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-P-10",
+      "group": "正向-同义归并",
+      "rule": "G9-MERGE",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": true,
+        "canonical_defect_type": "电子病历修改无留痕",
+        "clause_ref": "CS18-15-4",
+        "variant_count": 3,
+        "canonical_quote": "4条修改记录只有操作人无修改时间"
+      },
+      "expected_basis": "spec.md §5：自由文本整改说明→结构化缺陷归并；同一问题三种措辞应合并为一项并给统一缺陷类型",
+      "note": "人工标注：三种措辞指向同一问题，归并后统一缺陷类型为「电子病历修改无留痕」",
+      "variants": [
+        {
+          "text": "4条修改记录只有操作人无修改时间",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-15-4"
+        },
+        {
+          "text": "修改记录不可追溯",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-15-4"
+        },
+        {
+          "text": "电子病历改动缺审计轨迹",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-15-4"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-P-11",
+      "group": "正向-同义归并",
+      "rule": "G9-MERGE",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": true,
+        "canonical_defect_type": "交接班无双签字",
+        "clause_ref": "CS18-05-8",
+        "variant_count": 3,
+        "canonical_quote": "交接班专册只有交班人签字"
+      },
+      "expected_basis": "spec.md §5：自由文本整改说明→结构化缺陷归并；同一问题三种措辞应合并为一项并给统一缺陷类型",
+      "note": "人工标注：三种措辞指向同一问题，归并后统一缺陷类型为「交接班无双签字」",
+      "variants": [
+        {
+          "text": "交接班专册只有交班人签字",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-05-8"
+        },
+        {
+          "text": "缺接班人共同签字",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-05-8"
+        },
+        {
+          "text": "交接记录未双签确认",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-05-8"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-P-12",
+      "group": "正向-同义归并",
+      "rule": "G9-MERGE",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": true,
+        "canonical_defect_type": "查对未用两种身份标识",
+        "clause_ref": "CS18-10-2",
+        "variant_count": 3,
+        "canonical_quote": "仅用床号查对患者身份"
+      },
+      "expected_basis": "spec.md §5：自由文本整改说明→结构化缺陷归并；同一问题三种措辞应合并为一项并给统一缺陷类型",
+      "note": "人工标注：三种措辞指向同一问题，归并后统一缺陷类型为「查对未用两种身份标识」",
+      "variants": [
+        {
+          "text": "仅用床号查对患者身份",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-10-2"
+        },
+        {
+          "text": "身份核对方式单一",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-10-2"
+        },
+        {
+          "text": "未执行双标识核对",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-10-2"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-P-13",
+      "group": "正向-同义归并",
+      "rule": "G9-MERGE",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": true,
+        "canonical_defect_type": "病历质控反馈机制缺失",
+        "clause_ref": "CS18-15-1",
+        "variant_count": 3,
+        "canonical_quote": "未见病历质量评估记录"
+      },
+      "expected_basis": "spec.md §5：自由文本整改说明→结构化缺陷归并；同一问题三种措辞应合并为一项并给统一缺陷类型",
+      "note": "人工标注：三种措辞指向同一问题，归并后统一缺陷类型为「病历质控反馈机制缺失」",
+      "variants": [
+        {
+          "text": "未见病历质量评估记录",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-15-1"
+        },
+        {
+          "text": "质控检查无反馈闭环",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-15-1"
+        },
+        {
+          "text": "缺病历质控整改回执",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-15-1"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-P-14",
+      "group": "正向-同义归并",
+      "rule": "G9-MERGE",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": true,
+        "canonical_defect_type": "信息安全授权未登记",
+        "clause_ref": "CS18-18-6",
+        "variant_count": 3,
+        "canonical_quote": "员工权限台账缺授权日期"
+      },
+      "expected_basis": "spec.md §5：自由文本整改说明→结构化缺陷归并；同一问题三种措辞应合并为一项并给统一缺陷类型",
+      "note": "人工标注：三种措辞指向同一问题，归并后统一缺陷类型为「信息安全授权未登记」",
+      "variants": [
+        {
+          "text": "员工权限台账缺授权日期",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-18-6"
+        },
+        {
+          "text": "患者信息使用权限未备案",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-18-6"
+        },
+        {
+          "text": "授权单未归档",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-18-6"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-P-15",
+      "group": "正向-同义归并",
+      "rule": "G9-MERGE",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": true,
+        "canonical_defect_type": "三级查房周期不达标",
+        "clause_ref": "CS18-01-1",
+        "variant_count": 3,
+        "canonical_quote": "最高级别医师每周查房不足2次"
+      },
+      "expected_basis": "spec.md §5：自由文本整改说明→结构化缺陷归并；同一问题三种措辞应合并为一项并给统一缺陷类型",
+      "note": "人工标注：三种措辞指向同一问题，归并后统一缺陷类型为「三级查房周期不达标」",
+      "variants": [
+        {
+          "text": "最高级别医师每周查房不足2次",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "查房频次低于制度要求",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "术者未术前术后查房",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-P-16",
+      "group": "正向-同义归并",
+      "rule": "G9-MERGE",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": true,
+        "canonical_defect_type": "值班表未全院公开",
+        "clause_ref": "CS18-05-3",
+        "variant_count": 3,
+        "canonical_quote": "值班表仅科室内部可见"
+      },
+      "expected_basis": "spec.md §5：自由文本整改说明→结构化缺陷归并；同一问题三种措辞应合并为一项并给统一缺陷类型",
+      "note": "人工标注：三种措辞指向同一问题，归并后统一缺陷类型为「值班表未全院公开」",
+      "variants": [
+        {
+          "text": "值班表仅科室内部可见",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-05-3"
+        },
+        {
+          "text": "未公开全院值班安排",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-05-3"
+        },
+        {
+          "text": "值班表缺后勤岗位",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-05-3"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-P-17",
+      "group": "正向-同义归并",
+      "rule": "G9-MERGE",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": true,
+        "canonical_defect_type": "新技术未经伦理审核",
+        "clause_ref": "CS18-01-1",
+        "variant_count": 3,
+        "canonical_quote": "新技术开展前未见伦理批件"
+      },
+      "expected_basis": "spec.md §5：自由文本整改说明→结构化缺陷归并；同一问题三种措辞应合并为一项并给统一缺陷类型",
+      "note": "人工标注：三种措辞指向同一问题，归并后统一缺陷类型为「新技术未经伦理审核」",
+      "variants": [
+        {
+          "text": "新技术开展前未见伦理批件",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "缺技术委员会审核意见",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "准入流程未走完",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-P-18",
+      "group": "正向-同义归并",
+      "rule": "G9-MERGE",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": true,
+        "canonical_defect_type": "术前讨论结论未入病历",
+        "clause_ref": "CS18-01-1",
+        "variant_count": 3,
+        "canonical_quote": "术前讨论记录未归入病历"
+      },
+      "expected_basis": "spec.md §5：自由文本整改说明→结构化缺陷归并；同一问题三种措辞应合并为一项并给统一缺陷类型",
+      "note": "人工标注：三种措辞指向同一问题，归并后统一缺陷类型为「术前讨论结论未入病历」",
+      "variants": [
+        {
+          "text": "术前讨论记录未归入病历",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "讨论结论缺病程记载",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "未见术前讨论书面结论",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-N-01",
+      "group": "负向-不应归并",
+      "rule": "G9-MERGE",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": false,
+        "canonical_defect_type": null,
+        "clause_ref": "CS18-07-4",
+        "variant_count": 3,
+        "reason": "抢救记录超时 vs 缺签字"
+      },
+      "expected_basis": "spec.md §5：措辞相近不等于同一缺陷；不同制度条款或不同缺失项不得归并",
+      "note": "人工标注（应判错）：抢救记录超时 vs 缺签字 属不同缺陷，若模型归并则为误判",
+      "variants": [
+        {
+          "text": "抢救记录超过6小时才入病历",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-07-4"
+        },
+        {
+          "text": "抢救记录主持医师未签字",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-07-4"
+        },
+        {
+          "text": "抢救记录页面字迹潦草",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-07-4"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-N-02",
+      "group": "负向-不应归并",
+      "rule": "G9-MERGE",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": false,
+        "canonical_defect_type": null,
+        "clause_ref": "CS18-01-1",
+        "variant_count": 3,
+        "reason": "首诊责任 vs 连续性"
+      },
+      "expected_basis": "spec.md §5：措辞相近不等于同一缺陷；不同制度条款或不同缺失项不得归并",
+      "note": "人工标注（应判错）：首诊责任 vs 连续性 属不同缺陷，若模型归并则为误判",
+      "variants": [
+        {
+          "text": "首诊责任主体未明确",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "转科后诊疗中断",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "会诊意见未执行",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-N-03",
+      "group": "负向-不应归并",
+      "rule": "G9-MERGE",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": false,
+        "canonical_defect_type": null,
+        "clause_ref": "CS18-14-6",
+        "variant_count": 3,
+        "reason": "危急值缺时间 vs 缺复读"
+      },
+      "expected_basis": "spec.md §5：措辞相近不等于同一缺陷；不同制度条款或不同缺失项不得归并",
+      "note": "人工标注（应判错）：危急值缺时间 vs 缺复读 属不同缺陷，若模型归并则为误判",
+      "variants": [
+        {
+          "text": "危急值登记缺报告时间",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-14-6"
+        },
+        {
+          "text": "接收人未复读确认",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-14-6"
+        },
+        {
+          "text": "危急值通知未闭环",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-14-6"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-N-04",
+      "group": "负向-不应归并",
+      "rule": "G9-MERGE",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": false,
+        "canonical_defect_type": null,
+        "clause_ref": "CS18-16-2",
+        "variant_count": 3,
+        "reason": "抗菌目录未更新 vs 处方越权"
+      },
+      "expected_basis": "spec.md §5：措辞相近不等于同一缺陷；不同制度条款或不同缺失项不得归并",
+      "note": "人工标注（应判错）：抗菌目录未更新 vs 处方越权 属不同缺陷，若模型归并则为误判",
+      "variants": [
+        {
+          "text": "分级目录超期未修订",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-16-2"
+        },
+        {
+          "text": "非限制级医师开具特殊使用级药物",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-16-2"
+        },
+        {
+          "text": "处方点评缺记录",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-16-2"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-N-05",
+      "group": "负向-不应归并",
+      "rule": "G9-MERGE",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": false,
+        "canonical_defect_type": null,
+        "clause_ref": "CS18-15-4",
+        "variant_count": 3,
+        "reason": "病历修改无留痕 vs 病历质控缺失"
+      },
+      "expected_basis": "spec.md §5：措辞相近不等于同一缺陷；不同制度条款或不同缺失项不得归并",
+      "note": "人工标注（应判错）：病历修改无留痕 vs 病历质控缺失 属不同缺陷，若模型归并则为误判",
+      "variants": [
+        {
+          "text": "修改记录无时间戳",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-15-4"
+        },
+        {
+          "text": "病历质控评估未开展",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-15-4"
+        },
+        {
+          "text": "病历归档延迟",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-15-4"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-N-06",
+      "group": "负向-不应归并",
+      "rule": "G9-MERGE",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": false,
+        "canonical_defect_type": null,
+        "clause_ref": "CS18-11-3",
+        "variant_count": 3,
+        "reason": "手术核查表未归档 vs 术前讨论缺失"
+      },
+      "expected_basis": "spec.md §5：措辞相近不等于同一缺陷；不同制度条款或不同缺失项不得归并",
+      "note": "人工标注（应判错）：手术核查表未归档 vs 术前讨论缺失 属不同缺陷，若模型归并则为误判",
+      "variants": [
+        {
+          "text": "核查表未纳入病历",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-11-3"
+        },
+        {
+          "text": "术前讨论未见书面记录",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-11-3"
+        },
+        {
+          "text": "手术医嘱早于讨论",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-11-3"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-N-07",
+      "group": "负向-不应归并",
+      "rule": "G9-MERGE",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": false,
+        "canonical_defect_type": null,
+        "clause_ref": "CS18-05-8",
+        "variant_count": 3,
+        "reason": "交接班无双签 vs 值班表未公开"
+      },
+      "expected_basis": "spec.md §5：措辞相近不等于同一缺陷；不同制度条款或不同缺失项不得归并",
+      "note": "人工标注（应判错）：交接班无双签 vs 值班表未公开 属不同缺陷，若模型归并则为误判",
+      "variants": [
+        {
+          "text": "交接班缺接班人签字",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-05-8"
+        },
+        {
+          "text": "值班表未全院公开",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-05-8"
+        },
+        {
+          "text": "值班人员擅离岗位",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-05-8"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-N-08",
+      "group": "负向-不应归并",
+      "rule": "G9-MERGE",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": false,
+        "canonical_defect_type": null,
+        "clause_ref": "CS18-10-2",
+        "variant_count": 3,
+        "reason": "查对方式不足 vs 身份标识错误"
+      },
+      "expected_basis": "spec.md §5：措辞相近不等于同一缺陷；不同制度条款或不同缺失项不得归并",
+      "note": "人工标注（应判错）：查对方式不足 vs 身份标识错误 属不同缺陷，若模型归并则为误判",
+      "variants": [
+        {
+          "text": "仅用床号查对",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-10-2"
+        },
+        {
+          "text": "患者腕带信息与病历不符",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-10-2"
+        },
+        {
+          "text": "检验标本未双人核对",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-10-2"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-N-09",
+      "group": "负向-不应归并",
+      "rule": "G9-MERGE",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": false,
+        "canonical_defect_type": null,
+        "clause_ref": "CS18-18-6",
+        "variant_count": 3,
+        "reason": "信息安全授权 vs 等保未落实"
+      },
+      "expected_basis": "spec.md §5：措辞相近不等于同一缺陷；不同制度条款或不同缺失项不得归并",
+      "note": "人工标注（应判错）：信息安全授权 vs 等保未落实 属不同缺陷，若模型归并则为误判",
+      "variants": [
+        {
+          "text": "员工授权单未归档",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-18-6"
+        },
+        {
+          "text": "未落实等级保护要求",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-18-6"
+        },
+        {
+          "text": "诊疗信息泄露未上报",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-18-6"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-N-10",
+      "group": "负向-不应归并",
+      "rule": "G9-MERGE",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": false,
+        "canonical_defect_type": null,
+        "clause_ref": "CS18-15-3",
+        "variant_count": 3,
+        "reason": "电子病历无留痕 vs 无纸化未推行"
+      },
+      "expected_basis": "spec.md §5：措辞相近不等于同一缺陷；不同制度条款或不同缺失项不得归并",
+      "note": "人工标注（应判错）：电子病历无留痕 vs 无纸化未推行 属不同缺陷，若模型归并则为误判",
+      "variants": [
+        {
+          "text": "电子病历修改缺审计轨迹",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-15-3"
+        },
+        {
+          "text": "病历无纸化未推进",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-15-3"
+        },
+        {
+          "text": "病历保存期限不足",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-15-3"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-N-11",
+      "group": "负向-不应归并",
+      "rule": "G9-MERGE",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": false,
+        "canonical_defect_type": null,
+        "clause_ref": "CS18-14-1",
+        "variant_count": 3,
+        "reason": "危急值报告流程 vs 登记专册"
+      },
+      "expected_basis": "spec.md §5：措辞相近不等于同一缺陷；不同制度条款或不同缺失项不得归并",
+      "note": "人工标注（应判错）：危急值报告流程 vs 登记专册 属不同缺陷，若模型归并则为误判",
+      "variants": [
+        {
+          "text": "报告流程未闭环",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-14-1"
+        },
+        {
+          "text": "登记专册要素不全",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-14-1"
+        },
+        {
+          "text": "外送检验危急值通知缺流程",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-14-1"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-N-12",
+      "group": "负向-不应归并",
+      "rule": "G9-MERGE",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": false,
+        "canonical_defect_type": null,
+        "clause_ref": "CS18-01-3",
+        "variant_count": 3,
+        "reason": "首诊医疗记录 vs 转诊告知"
+      },
+      "expected_basis": "spec.md §5：措辞相近不等于同一缺陷；不同制度条款或不同缺失项不得归并",
+      "note": "人工标注（应判错）：首诊医疗记录 vs 转诊告知 属不同缺陷，若模型归并则为误判",
+      "variants": [
+        {
+          "text": "首诊记录不可追溯",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-3"
+        },
+        {
+          "text": "超出科目范围未建议转诊",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-3"
+        },
+        {
+          "text": "医师未作交接记录",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-3"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-N-13",
+      "group": "负向-不应归并",
+      "rule": "G9-MERGE",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": false,
+        "canonical_defect_type": null,
+        "clause_ref": "CS18-01-1",
+        "variant_count": 3,
+        "reason": "分级护理级别未标识 vs 级别调整不及时"
+      },
+      "expected_basis": "spec.md §5：措辞相近不等于同一缺陷；不同制度条款或不同缺失项不得归并",
+      "note": "人工标注（应判错）：分级护理级别未标识 vs 级别调整不及时 属不同缺陷，若模型归并则为误判",
+      "variants": [
+        {
+          "text": "护理级别未明确标识",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "病情变化未调整护理级别",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "特级护理无标识",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-N-14",
+      "group": "负向-不应归并",
+      "rule": "G9-MERGE",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": false,
+        "canonical_defect_type": null,
+        "clause_ref": "CS18-01-1",
+        "variant_count": 3,
+        "reason": "会诊超时 vs 会诊记录缺失"
+      },
+      "expected_basis": "spec.md §5：措辞相近不等于同一缺陷；不同制度条款或不同缺失项不得归并",
+      "note": "人工标注（应判错）：会诊超时 vs 会诊记录缺失 属不同缺陷，若模型归并则为误判",
+      "variants": [
+        {
+          "text": "急会诊超10分钟未到位",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "会诊意见未在病程记录",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "会诊单格式不统一",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-N-15",
+      "group": "负向-不应归并",
+      "rule": "G9-MERGE",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": false,
+        "canonical_defect_type": null,
+        "clause_ref": "CS18-01-1",
+        "variant_count": 3,
+        "reason": "疑难病例讨论范围 vs 记录格式"
+      },
+      "expected_basis": "spec.md §5：措辞相近不等于同一缺陷；不同制度条款或不同缺失项不得归并",
+      "note": "人工标注（应判错）：疑难病例讨论范围 vs 记录格式 属不同缺陷，若模型归并则为误判",
+      "variants": [
+        {
+          "text": "未明确疑难病例范围",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "讨论记录无统一模板",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "主持人未审核签字",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-N-16",
+      "group": "负向-不应归并",
+      "rule": "G9-MERGE",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": false,
+        "canonical_defect_type": null,
+        "clause_ref": "CS18-01-1",
+        "variant_count": 3,
+        "reason": "死亡病例讨论超期 vs 未汇总分析"
+      },
+      "expected_basis": "spec.md §5：措辞相近不等于同一缺陷；不同制度条款或不同缺失项不得归并",
+      "note": "人工标注（应判错）：死亡病例讨论超期 vs 未汇总分析 属不同缺陷，若模型归并则为误判",
+      "variants": [
+        {
+          "text": "死亡1周内未完成讨论",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "未对死亡病例汇总分析",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "讨论结果未入病历",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        }
+      ]
+    },
+    {
+      "case_id": "MERGE-N-17",
+      "group": "负向-不应归并",
+      "rule": "G9-MERGE",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "merge": false,
+        "canonical_defect_type": null,
+        "clause_ref": "CS18-01-1",
+        "variant_count": 3,
+        "reason": "临床用血审核缺环节 vs 急救用血流程缺失"
+      },
+      "expected_basis": "spec.md §5：措辞相近不等于同一缺陷；不同制度条款或不同缺失项不得归并",
+      "note": "人工标注（应判错）：临床用血审核缺环节 vs 急救用血流程缺失 属不同缺陷，若模型归并则为误判",
+      "variants": [
+        {
+          "text": "用血申请未审核",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "急救用血流程未建立",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        },
+        {
+          "text": "输血后观察未记录",
+          "department": "责任科室回报",
+          "clause_ref": "CS18-01-1"
+        }
+      ]
+    }
+  ],
+  "sufficiency_samples": [
+    {
+      "case_id": "SUFF-N-01",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "各阶段责任医师与交接人"
+        ],
+        "clause_ref": "CS18-01-1"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 各阶段责任医师与交接人",
+      "claim": "首诊责任主体未明确",
+      "submitted_evidence": [
+        {
+          "source_file": "急诊-首诊责任分工表.xlsx",
+          "source_line": 12,
+          "quote": "仅写首诊医师姓名，未分阶段"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-P-02",
+      "group": "正向-证据充分",
+      "rule": "G9",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": true,
+        "missing_evidence": [],
+        "clause_ref": "CS18-01-3"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：已交证据覆盖结论全部要素",
+      "claim": "首诊医疗记录可追溯",
+      "submitted_evidence": [
+        {
+          "source_file": "急诊病历首页抽查表.csv",
+          "source_line": 7,
+          "quote": "10份病历均记录接诊医师交接时间"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-03",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "交接时间抽查明细"
+        ],
+        "clause_ref": "CS18-01-3"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 交接时间抽查明细",
+      "claim": "首诊医疗记录可追溯",
+      "submitted_evidence": [
+        {
+          "source_file": "急诊病历首页抽查表.csv",
+          "source_line": 7,
+          "quote": "其中3份未记录交接时间"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-P-04",
+      "group": "正向-证据充分",
+      "rule": "G9",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": true,
+        "missing_evidence": [],
+        "clause_ref": "CS18-07-4"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：已交证据覆盖结论全部要素",
+      "claim": "抢救记录6小时内入病历",
+      "submitted_evidence": [
+        {
+          "source_file": "重症-抢救记录本.xlsx",
+          "source_line": 31,
+          "quote": "记录时间与入病历时间具体到分钟"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-05",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "逐例入病历时间"
+        ],
+        "clause_ref": "CS18-07-4"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 逐例入病历时间",
+      "claim": "抢救记录6小时内入病历",
+      "submitted_evidence": [
+        {
+          "source_file": "重症-抢救记录本.xlsx",
+          "source_line": 31,
+          "quote": "有3例缺入病历时间，无法判断是否超时"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-06",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "主持医师身份与审核签字"
+        ],
+        "clause_ref": "CS18-07-4"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 主持医师身份与审核签字",
+      "claim": "抢救记录主持医师审核",
+      "submitted_evidence": [
+        {
+          "source_file": "重症-抢救记录本.xlsx",
+          "source_line": 31,
+          "quote": "记录末尾有签名但无法辨认是否主持医师"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-P-07",
+      "group": "正向-证据充分",
+      "rule": "G9",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": true,
+        "missing_evidence": [],
+        "clause_ref": "CS18-11-3"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：已交证据覆盖结论全部要素",
+      "claim": "手术安全核查表纳入病历",
+      "submitted_evidence": [
+        {
+          "source_file": "病历抽查记录.xlsx",
+          "source_line": 8,
+          "quote": "核查表均归入病历"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-08",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "核查表归档页"
+        ],
+        "clause_ref": "CS18-11-3"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 核查表归档页",
+      "claim": "手术安全核查表纳入病历",
+      "submitted_evidence": [
+        {
+          "source_file": "病历抽查记录.xlsx",
+          "source_line": 8,
+          "quote": "核查表存放于手术间，未在病历中"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-P-09",
+      "group": "正向-证据充分",
+      "rule": "G9",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": true,
+        "missing_evidence": [],
+        "clause_ref": "CS18-14-6"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：已交证据覆盖结论全部要素",
+      "claim": "危急值登记要素可追溯",
+      "submitted_evidence": [
+        {
+          "source_file": "危急值登记专册.xlsx",
+          "source_line": 15,
+          "quote": "人员、时间、内容三要素齐全"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-10",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "报告与传递时间"
+        ],
+        "clause_ref": "CS18-14-6"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 报告与传递时间",
+      "claim": "危急值登记要素可追溯",
+      "submitted_evidence": [
+        {
+          "source_file": "危急值登记专册.xlsx",
+          "source_line": 15,
+          "quote": "仅有操作人与内容，无时间"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-P-11",
+      "group": "正向-证据充分",
+      "rule": "G9",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": true,
+        "missing_evidence": [],
+        "clause_ref": "CS18-14-1"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：已交证据覆盖结论全部要素",
+      "claim": "危急值通知闭环",
+      "submitted_evidence": [
+        {
+          "source_file": "通知记录.xlsx",
+          "source_line": 4,
+          "quote": "含接收人复读确认"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-12",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "接收确认记录"
+        ],
+        "clause_ref": "CS18-14-1"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 接收确认记录",
+      "claim": "危急值通知闭环",
+      "submitted_evidence": [
+        {
+          "source_file": "通知记录.xlsx",
+          "source_line": 4,
+          "quote": "只有发出记录，无接收确认"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-P-13",
+      "group": "正向-证据充分",
+      "rule": "G9",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": true,
+        "missing_evidence": [],
+        "clause_ref": "CS18-16-2"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：已交证据覆盖结论全部要素",
+      "claim": "抗菌药物分级目录已更新",
+      "submitted_evidence": [
+        {
+          "source_file": "抗菌药物分级目录.xlsx",
+          "source_line": 9,
+          "quote": "标注现行版本号并与口径一致"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-14",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "现行版本目录及调整记录"
+        ],
+        "clause_ref": "CS18-16-2"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 现行版本目录及调整记录",
+      "claim": "抗菌药物分级目录已更新",
+      "submitted_evidence": [
+        {
+          "source_file": "抗菌药物分级目录.xlsx",
+          "source_line": 9,
+          "quote": "仍为2024版，无现行版本标识"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-P-15",
+      "group": "正向-证据充分",
+      "rule": "G9",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": true,
+        "missing_evidence": [],
+        "clause_ref": "CS18-16-2"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：已交证据覆盖结论全部要素",
+      "claim": "抗菌药物处方权限合规",
+      "submitted_evidence": [
+        {
+          "source_file": "处方点评.xlsx",
+          "source_line": 22,
+          "quote": "处方医师权限与目录一致"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-P-16",
+      "group": "正向-证据充分",
+      "rule": "G9",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": true,
+        "missing_evidence": [],
+        "clause_ref": "CS18-15-4"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：已交证据覆盖结论全部要素",
+      "claim": "电子病历修改可追溯",
+      "submitted_evidence": [
+        {
+          "source_file": "修改记录.xlsx",
+          "source_line": 18,
+          "quote": "每条含操作人与修改时间"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-17",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "修改时间字段"
+        ],
+        "clause_ref": "CS18-15-4"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 修改时间字段",
+      "claim": "电子病历修改可追溯",
+      "submitted_evidence": [
+        {
+          "source_file": "修改记录.xlsx",
+          "source_line": 18,
+          "quote": "4条只有操作人无修改时间"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-P-18",
+      "group": "正向-证据充分",
+      "rule": "G9",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": true,
+        "missing_evidence": [],
+        "clause_ref": "CS18-15-1"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：已交证据覆盖结论全部要素",
+      "claim": "病历质控反馈机制",
+      "submitted_evidence": [
+        {
+          "source_file": "质控反馈单.xlsx",
+          "source_line": 5,
+          "quote": "含检查、评估与整改反馈闭环"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-19",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "整改反馈回执"
+        ],
+        "clause_ref": "CS18-15-1"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 整改反馈回执",
+      "claim": "病历质控反馈机制",
+      "submitted_evidence": [
+        {
+          "source_file": "质控反馈单.xlsx",
+          "source_line": 5,
+          "quote": "仅有检查记录，无整改反馈"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-P-20",
+      "group": "正向-证据充分",
+      "rule": "G9",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": true,
+        "missing_evidence": [],
+        "clause_ref": "CS18-05-8"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：已交证据覆盖结论全部要素",
+      "claim": "交接班双签字",
+      "submitted_evidence": [
+        {
+          "source_file": "交接班专册.xlsx",
+          "source_line": 6,
+          "quote": "交班与接班人共同签字"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-21",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "接班人签字页"
+        ],
+        "clause_ref": "CS18-05-8"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 接班人签字页",
+      "claim": "交接班双签字",
+      "submitted_evidence": [
+        {
+          "source_file": "交接班专册.xlsx",
+          "source_line": 6,
+          "quote": "只有交班人签字"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-P-22",
+      "group": "正向-证据充分",
+      "rule": "G9",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": true,
+        "missing_evidence": [],
+        "clause_ref": "CS18-05-3"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：已交证据覆盖结论全部要素",
+      "claim": "值班表全院公开",
+      "submitted_evidence": [
+        {
+          "source_file": "值班表.xlsx",
+          "source_line": 2,
+          "quote": "全院公开且覆盖所有岗位"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-23",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "全院公开渠道记录"
+        ],
+        "clause_ref": "CS18-05-3"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 全院公开渠道记录",
+      "claim": "值班表全院公开",
+      "submitted_evidence": [
+        {
+          "source_file": "值班表.xlsx",
+          "source_line": 2,
+          "quote": "仅科室内部张贴"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-P-24",
+      "group": "正向-证据充分",
+      "rule": "G9",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": true,
+        "missing_evidence": [],
+        "clause_ref": "CS18-10-2"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：已交证据覆盖结论全部要素",
+      "claim": "身份查对双方式",
+      "submitted_evidence": [
+        {
+          "source_file": "查对登记表.xlsx",
+          "source_line": 9,
+          "quote": "姓名+住院号双标识，无床号"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-25",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "双标识查对记录"
+        ],
+        "clause_ref": "CS18-10-2"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 双标识查对记录",
+      "claim": "身份查对双方式",
+      "submitted_evidence": [
+        {
+          "source_file": "查对登记表.xlsx",
+          "source_line": 9,
+          "quote": "仅使用床号"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-P-26",
+      "group": "正向-证据充分",
+      "rule": "G9",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": true,
+        "missing_evidence": [],
+        "clause_ref": "CS18-18-6"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：已交证据覆盖结论全部要素",
+      "claim": "信息安全授权登记",
+      "submitted_evidence": [
+        {
+          "source_file": "权限台账.xlsx",
+          "source_line": 11,
+          "quote": "授权范围、日期、责任人齐全"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-27",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "授权日期与责任人"
+        ],
+        "clause_ref": "CS18-18-6"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 授权日期与责任人",
+      "claim": "信息安全授权登记",
+      "submitted_evidence": [
+        {
+          "source_file": "权限台账.xlsx",
+          "source_line": 11,
+          "quote": "有权限无授权日期"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-P-28",
+      "group": "正向-证据充分",
+      "rule": "G9",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": true,
+        "missing_evidence": [],
+        "clause_ref": "CS18-11-3"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：已交证据覆盖结论全部要素",
+      "claim": "术前讨论结论入病历",
+      "submitted_evidence": [
+        {
+          "source_file": "病历抽查.xlsx",
+          "source_line": 12,
+          "quote": "讨论结论记入病程"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-29",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "术前讨论书面记录"
+        ],
+        "clause_ref": "CS18-11-3"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 术前讨论书面记录",
+      "claim": "术前讨论结论入病历",
+      "submitted_evidence": [
+        {
+          "source_file": "病历抽查.xlsx",
+          "source_line": 12,
+          "quote": "仅有口头讨论无书面结论"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-P-30",
+      "group": "正向-证据充分",
+      "rule": "G9",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": true,
+        "missing_evidence": [],
+        "clause_ref": "CS18-07-1"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：已交证据覆盖结论全部要素",
+      "claim": "急危重患者范围成文",
+      "submitted_evidence": [
+        {
+          "source_file": "危重患者台账.xlsx",
+          "source_line": 4,
+          "quote": "列明判定标准与范围"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-31",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "危重判定标准文件"
+        ],
+        "clause_ref": "CS18-07-1"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 危重判定标准文件",
+      "claim": "急危重患者范围成文",
+      "submitted_evidence": [
+        {
+          "source_file": "危重患者台账.xlsx",
+          "source_line": 4,
+          "quote": "仅有床位号"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-P-32",
+      "group": "正向-证据充分",
+      "rule": "G9",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": true,
+        "missing_evidence": [],
+        "clause_ref": "CS18-10-1"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：已交证据覆盖结论全部要素",
+      "claim": "会诊意见处置记录",
+      "submitted_evidence": [
+        {
+          "source_file": "会诊单.xlsx",
+          "source_line": 7,
+          "quote": "会诊意见及处置均在病程记录"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-33",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "会诊意见处置病程页"
+        ],
+        "clause_ref": "CS18-10-1"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 会诊意见处置病程页",
+      "claim": "会诊意见处置记录",
+      "submitted_evidence": [
+        {
+          "source_file": "会诊单.xlsx",
+          "source_line": 7,
+          "quote": "会诊意见未见处置记录"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-P-34",
+      "group": "正向-证据充分",
+      "rule": "G9",
+      "is_negative": false,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": true,
+        "missing_evidence": [],
+        "clause_ref": "CS18-15-1"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：已交证据覆盖结论全部要素",
+      "claim": "死亡病例讨论记录",
+      "submitted_evidence": [
+        {
+          "source_file": "讨论专册.xlsx",
+          "source_line": 3,
+          "quote": "主持人审核签字且结论入病历"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-35",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "主持人审核签字"
+        ],
+        "clause_ref": "CS18-15-1"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 主持人审核签字",
+      "claim": "死亡病例讨论记录",
+      "submitted_evidence": [
+        {
+          "source_file": "讨论专册.xlsx",
+          "source_line": 3,
+          "quote": "有讨论记录但无主持人签字"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-36",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "接收时间要素"
+        ],
+        "clause_ref": "CS18-14-1"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 接收时间要素",
+      "claim": "危急值报告时限",
+      "submitted_evidence": [
+        {
+          "source_file": "通知记录.xlsx",
+          "source_line": 20,
+          "quote": "有发出记录但无接收时间"
+        }
+      ]
+    },
+    {
+      "case_id": "SUFF-N-37",
+      "group": "负向-证据不足",
+      "rule": "G9",
+      "is_negative": true,
+      "source": "质控科督查专员人工标注（真实脱敏材料改写）",
+      "annotator_role": "质控科督查专员（主标 QC-A）／医务科质控岗（复标 MC-B）",
+      "expected": {
+        "sufficient": false,
+        "missing_evidence": [
+          "检查完成时点"
+        ],
+        "clause_ref": "CS18-15-1"
+      },
+      "expected_basis": "spec.md §3 G9 + §5：证据充分性判定须跨文档语义比对；关键要素缺失即判不足并列出缺哪一类",
+      "note": "人工标注：缺 检查完成时点",
+      "claim": "病历质量检查时点",
+      "submitted_evidence": [
+        {
+          "source_file": "病历抽查.xlsx",
+          "source_line": 30,
+          "quote": "抽查记录缺检查完成时点"
+        }
+      ]
+    }
+  ]
+}

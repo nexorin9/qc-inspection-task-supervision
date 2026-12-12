@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "source": "tests/gold/model/index.json（人工显式标注）",
+  "total": 72,
+  "merge_sample_count": 35,
+  "sufficiency_sample_count": 37,
+  "negative_count": 37,
+  "negative_ratio": 0.5139,
+  "by_group": {
+    "正向-同义归并": 18,
+    "正向-证据充分": 17,
+    "负向-不应归并": 17,
+    "负向-证据不足": 20
+  },
+  "by_rule": {
+    "G9": 37,
+    "G9-MERGE": 35
+  },
+  "annotation_source_coverage": true,
+  "acceptance_definition": "采纳率 = 人工确认后被采纳结论数 ÷ 模型产出结论数",
+  "thresholds": {
+    "min_merge_samples": 30,
+    "min_sufficiency_samples": 30,
+    "min_negative_ratio": 0.5
+  },
+  "checks": {
+    "merge_count_ok": true,
+    "sufficiency_count_ok": true,
+    "negative_ratio_ok": true,
+    "source_field_ok": true
+  }
+}

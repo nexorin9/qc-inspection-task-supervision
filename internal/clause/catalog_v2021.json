@@ -1,0 +1,238 @@
+{
+  "catalog_version": "CS2021.1",
+  "basis": {
+    "doc_title": "医疗质量安全核心制度要点",
+    "doc_number": "国卫医发〔2018〕8号",
+    "carrier": "东卫健发〔2021〕93号（转载全文）",
+    "carrier_file": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html"
+  },
+  "version_registry": [
+    {
+      "catalog_version": "CS2021.1",
+      "effective_from": "2021-06-10",
+      "note": "东卫健发〔2021〕93号转载全文，最小可用版本（首批 20 条）"
+    },
+    {
+      "catalog_version": "CS2022.1",
+      "effective_from": "2022-01-01",
+      "note": "补充会诊、分级护理、术前讨论等制度分类"
+    },
+    {
+      "catalog_version": "CS2024.1",
+      "effective_from": "2024-01-01",
+      "note": "18 项核心制度基本要求全覆盖，现行版本"
+    }
+  ],
+  "clauses": [
+    {
+      "clause_ref": "CS18-01-1",
+      "catalog_version": "CS2021.1",
+      "system_no": 1,
+      "system_name": "首诊负责制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "明确患者在诊疗过程中不同阶段的责任主体。",
+      "basis": "国卫医发〔2018〕8号 一、首诊负责制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-01-3",
+      "catalog_version": "CS2021.1",
+      "system_no": 1,
+      "system_name": "首诊负责制度",
+      "level": "基本要求",
+      "item_no": "3",
+      "clause_text": "首诊医师应当作好医疗记录，保障医疗行为可追溯。",
+      "basis": "国卫医发〔2018〕8号 一、首诊负责制度（二）3"
+    },
+    {
+      "clause_ref": "CS18-05-1",
+      "catalog_version": "CS2021.1",
+      "system_no": 5,
+      "system_name": "值班和交接班制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "医疗机构应当建立全院性医疗值班体系，包括临床、医技、护理部门以及提供诊疗支持的后勤部门，明确值班岗位职责并保证常态运行。",
+      "basis": "国卫医发〔2018〕8号 五、值班和交接班制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-05-3",
+      "catalog_version": "CS2021.1",
+      "system_no": 5,
+      "system_name": "值班和交接班制度",
+      "level": "基本要求",
+      "item_no": "3",
+      "clause_text": "医疗机构及科室应当明确各值班岗位职责、值班人员资质和人数。值班表应当在全院公开，值班表应当涵盖与患者诊疗相关的所有岗位和时间。",
+      "basis": "国卫医发〔2018〕8号 五、值班和交接班制度（二）3"
+    },
+    {
+      "clause_ref": "CS18-05-7",
+      "catalog_version": "CS2021.1",
+      "system_no": 5,
+      "system_name": "值班和交接班制度",
+      "level": "基本要求",
+      "item_no": "7",
+      "clause_text": "值班期间所有的诊疗活动必须及时记入病历。",
+      "basis": "国卫医发〔2018〕8号 五、值班和交接班制度（二）7"
+    },
+    {
+      "clause_ref": "CS18-05-8",
+      "catalog_version": "CS2021.1",
+      "system_no": 5,
+      "system_name": "值班和交接班制度",
+      "level": "基本要求",
+      "item_no": "8",
+      "clause_text": "交接班内容应当专册记录，并由交班人员和接班人员共同签字确认。",
+      "basis": "国卫医发〔2018〕8号 五、值班和交接班制度（二）8"
+    },
+    {
+      "clause_ref": "CS18-07-1",
+      "catalog_version": "CS2021.1",
+      "system_no": 7,
+      "system_name": "急危重患者抢救制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "医疗机构及临床科室应当明确急危重患者的范围，包括但不限于出现以下情形的患者：病情危重，不立即处置可能存在危及生命或出现重要脏器功能严重损害；生命体征不稳定并有恶化倾向等。",
+      "basis": "国卫医发〔2018〕8号 七、急危重患者抢救制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-07-4",
+      "catalog_version": "CS2021.1",
+      "system_no": 7,
+      "system_name": "急危重患者抢救制度",
+      "level": "基本要求",
+      "item_no": "4",
+      "clause_text": "抢救完成后6小时内应当将抢救记录记入病历，记录时间应具体到分钟，主持抢救的人员应当审核并签字。",
+      "basis": "国卫医发〔2018〕8号 七、急危重患者抢救制度（二）4"
+    },
+    {
+      "clause_ref": "CS18-10-1",
+      "catalog_version": "CS2021.1",
+      "system_no": 10,
+      "system_name": "查对制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "医疗机构的查对制度应当涵盖患者身份识别、临床诊疗行为、设备设施运行和医疗环境安全等相关方面。",
+      "basis": "国卫医发〔2018〕8号 十、查对制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-10-2",
+      "catalog_version": "CS2021.1",
+      "system_no": 10,
+      "system_name": "查对制度",
+      "level": "基本要求",
+      "item_no": "2",
+      "clause_text": "每项医疗行为都必须查对患者身份。应当至少使用两种身份查对方式，严禁将床号作为身份查对的标识。为无名患者进行诊疗活动时，须双人核对。用电子设备辨别患者身份时，仍需口语化查对。",
+      "basis": "国卫医发〔2018〕8号 十、查对制度（二）2"
+    },
+    {
+      "clause_ref": "CS18-11-1",
+      "catalog_version": "CS2021.1",
+      "system_no": 11,
+      "system_name": "手术安全核查制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "医疗机构应当建立手术安全核查制度和标准化流程。",
+      "basis": "国卫医发〔2018〕8号 十一、手术安全核查制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-11-3",
+      "catalog_version": "CS2021.1",
+      "system_no": 11,
+      "system_name": "手术安全核查制度",
+      "level": "基本要求",
+      "item_no": "3",
+      "clause_text": "手术安全核查表应当纳入病历。",
+      "basis": "国卫医发〔2018〕8号 十一、手术安全核查制度（二）3"
+    },
+    {
+      "clause_ref": "CS18-14-1",
+      "catalog_version": "CS2021.1",
+      "system_no": 14,
+      "system_name": "危急值报告制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "医疗机构应当分别建立住院和门急诊患者危急值报告具体管理流程和记录规范，确保危急值信息准确，传递及时，信息传递各环节无缝衔接且可追溯。",
+      "basis": "国卫医发〔2018〕8号 十四、危急值报告制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-14-6",
+      "catalog_version": "CS2021.1",
+      "system_no": 14,
+      "system_name": "危急值报告制度",
+      "level": "基本要求",
+      "item_no": "6",
+      "clause_text": "医疗机构应当统一制定临床危急值信息登记专册和模板，确保危急值信息报告全流程的人员、时间、内容等关键要素可追溯。",
+      "basis": "国卫医发〔2018〕8号 十四、危急值报告制度（二）6"
+    },
+    {
+      "clause_ref": "CS18-15-1",
+      "catalog_version": "CS2021.1",
+      "system_no": 15,
+      "system_name": "病历管理制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "医疗机构应当建立住院及门急诊病历管理和质量控制制度，严格落实国家病历书写、管理和应用相关规定，建立病历质量检查、评估与反馈机制。",
+      "basis": "国卫医发〔2018〕8号 十五、病历管理制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-15-3",
+      "catalog_version": "CS2021.1",
+      "system_no": 15,
+      "system_name": "病历管理制度",
+      "level": "基本要求",
+      "item_no": "3",
+      "clause_text": "实施电子病历的医疗机构，应当建立电子病历的建立、记录、修改、使用、存储、传输、质控、安全等级保护等管理制度。",
+      "basis": "国卫医发〔2018〕8号 十五、病历管理制度（二）3"
+    },
+    {
+      "clause_ref": "CS18-15-4",
+      "catalog_version": "CS2021.1",
+      "system_no": 15,
+      "system_name": "病历管理制度",
+      "level": "基本要求",
+      "item_no": "4",
+      "clause_text": "医疗机构应当保障病历资料安全，病历内容记录与修改信息可追溯。",
+      "basis": "国卫医发〔2018〕8号 十五、病历管理制度（二）4"
+    },
+    {
+      "clause_ref": "CS18-16-2",
+      "catalog_version": "CS2021.1",
+      "system_no": 16,
+      "system_name": "抗菌药物分级管理制度",
+      "level": "基本要求",
+      "item_no": "2",
+      "clause_text": "医疗机构应当严格按照有关规定建立本机构抗菌药物分级管理目录和医师抗菌药物处方权限，并定期调整。",
+      "basis": "国卫医发〔2018〕8号 十六、抗菌药物分级管理制度（二）2"
+    },
+    {
+      "clause_ref": "CS18-16-4",
+      "catalog_version": "CS2021.1",
+      "system_no": 16,
+      "system_name": "抗菌药物分级管理制度",
+      "level": "基本要求",
+      "item_no": "4",
+      "clause_text": "医疗机构应当按照抗菌药物分级管理原则，建立抗菌药物遴选、采购、处方、调剂、临床应用和药物评价的管理制度和具体操作流程。",
+      "basis": "国卫医发〔2018〕8号 十六、抗菌药物分级管理制度（二）4"
+    },
+    {
+      "clause_ref": "CS18-18-1",
+      "catalog_version": "CS2021.1",
+      "system_no": 18,
+      "system_name": "信息安全管理制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "医疗机构应当依法依规建立覆盖患者诊疗信息管理全流程的制度和技术保障体系，完善组织架构，明确管理部门，落实信息安全等级保护等有关要求。",
+      "basis": "国卫医发〔2018〕8号 十八、信息安全管理制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-18-6",
+      "catalog_version": "CS2021.1",
+      "system_no": 18,
+      "system_name": "信息安全管理制度",
+      "level": "基本要求",
+      "item_no": "6",
+      "clause_text": "医疗机构应当建立员工授权管理制度，明确员工的患者诊疗信息使用权限和相关责任。医疗机构应当为员工使用患者诊疗信息提供便利和安全保障，因个人授权信息保管不当造成的不良后果由被授权人承担。",
+      "basis": "国卫医发〔2018〕8号 十八、信息安全管理制度（二）6"
+    }
+  ]
+}

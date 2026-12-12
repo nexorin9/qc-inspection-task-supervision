@@ -1,0 +1,86 @@
+{
+  "batch_no": "示例批次",
+  "catalog_version": "CS2021.1",
+  "generated_at": "2026-11-21T08:40:00+08:00",
+  "connection": "online",
+  "clauses": {
+    "CS18-01-1": {"system": "首诊负责制度", "level": "基本要求", "basis": "国卫医发〔2018〕8号 一、首诊负责制度（二）1", "text": "明确患者在诊疗过程中不同阶段的责任主体。"},
+    "CS18-01-3": {"system": "首诊负责制度", "level": "基本要求", "basis": "国卫医发〔2018〕8号 一、首诊负责制度（二）3", "text": "首诊医师应当作好医疗记录，保障医疗行为可追溯。"},
+    "CS18-07-1": {"system": "急危重患者抢救制度", "level": "基本要求", "basis": "国卫医发〔2018〕8号 七、急危重患者抢救制度（二）1", "text": "医疗机构及临床科室应当明确急危重患者的范围，包括但不限于出现以下情形的患者：病情危重，不立即处置可能存在危及生命或出现重要脏器功能严重损害；生命体征不稳定并有恶化倾向等。"},
+    "CS18-07-4": {"system": "急危重患者抢救制度", "level": "基本要求", "basis": "国卫医发〔2018〕8号 七、急危重患者抢救制度（二）4", "text": "抢救完成后6小时内应当将抢救记录记入病历，记录时间应具体到分钟，主持抢救的人员应当审核并签字。"},
+    "CS18-11-1": {"system": "手术安全核查制度", "level": "基本要求", "basis": "国卫医发〔2018〕8号 十一、手术安全核查制度（二）1", "text": "医疗机构应当建立手术安全核查制度和标准化流程。"},
+    "CS18-11-3": {"system": "手术安全核查制度", "level": "基本要求", "basis": "国卫医发〔2018〕8号 十一、手术安全核查制度（二）3", "text": "手术安全核查表应当纳入病历。"},
+    "CS18-14-1": {"system": "危急值报告制度", "level": "基本要求", "basis": "国卫医发〔2018〕8号 十四、危急值报告制度（二）1", "text": "医疗机构应当分别建立住院和门急诊患者危急值报告具体管理流程和记录规范，确保危急值信息准确，传递及时，信息传递各环节无缝衔接且可追溯。"},
+    "CS18-14-6": {"system": "危急值报告制度", "level": "基本要求", "basis": "国卫医发〔2018〕8号 十四、危急值报告制度（二）6", "text": "医疗机构应当统一制定临床危急值信息登记专册和模板，确保危急值信息报告全流程的人员、时间、内容等关键要素可追溯。"},
+    "CS18-18-1": {"system": "信息安全管理制度", "level": "基本要求", "basis": "国卫医发〔2018〕8号 十八、信息安全管理制度（二）1", "text": "医疗机构应当依法依规建立覆盖患者诊疗信息管理全流程的制度和技术保障体系，完善组织架构，明确管理部门，落实信息安全等级保护等有关要求。"},
+    "CS18-18-6": {"system": "信息安全管理制度", "level": "基本要求", "basis": "国卫医发〔2018〕8号 十八、信息安全管理制度（二）6", "text": "医疗机构应当建立员工授权管理制度，明确员工的患者诊疗信息使用权限和相关责任。"},
+    "CS18-16-2": {"system": "抗菌药物分级管理制度", "level": "基本要求", "basis": "国卫医发〔2018〕8号 十六、抗菌药物分级管理制度（二）2", "text": ""},
+    "CS18-15-3": {"system": "病历管理制度", "level": "基本要求", "basis": "国卫医发〔2018〕8号 十五、病历管理制度（二）3", "text": "实施电子病历的医疗机构，应当建立电子病历的建立、记录、修改、使用、存储、传输、质控、安全等级保护等管理制度。"}
+  },
+  "tasks": [
+    {"task_id": "ZD-示例-01", "dept_code": "急诊医学科", "dept_name": "急诊医学科", "evidence_mode": "材料上报", "deadline": "2026-11-25 18:00", "state": "执行中", "overdue_days": 0, "next": "责任科室", "clause_refs": ["CS18-01-1", "CS18-01-3"], "revision": 1, "finding_ids": ["F-ZD-示例-01-CS18-01-1", "F-ZD-示例-01-CS18-01-3"], "issued_at": "2026-11-16 09:00", "report_count": 2},
+    {"task_id": "ZD-示例-02", "dept_code": "重症医学科", "dept_name": "重症医学科", "evidence_mode": "材料上报", "deadline": "2026-11-18 18:00", "state": "已逾期", "overdue_days": 3, "next": "质控科", "clause_refs": ["CS18-07-1", "CS18-07-4"], "revision": 1, "finding_ids": ["F-ZD-示例-02-CS18-07-1", "F-ZD-示例-02-CS18-07-4"], "issued_at": "2026-11-16 09:05", "report_count": 2},
+    {"task_id": "ZD-示例-03", "dept_code": "手术室", "dept_name": "手术室", "evidence_mode": "现场核查", "deadline": "2026-11-28 18:00", "state": "已派发", "overdue_days": 0, "next": "责任科室", "clause_refs": ["CS18-11-1", "CS18-11-3"], "revision": 1, "finding_ids": [], "issued_at": "2026-11-16 09:10", "report_count": 0},
+    {"task_id": "ZD-示例-04", "dept_code": "检验科", "dept_name": "检验科", "evidence_mode": "系统取数", "deadline": "2026-11-20 18:00", "state": "已逾期", "overdue_days": 1, "next": "质控科", "clause_refs": ["CS18-14-1", "CS18-14-6"], "revision": 1, "finding_ids": [], "issued_at": "2026-11-16 09:15", "report_count": 0},
+    {"task_id": "ZD-示例-05", "dept_code": "信息科", "dept_name": "信息科", "evidence_mode": "台账抽查", "deadline": "2026-11-24 18:00", "state": "已派发", "overdue_days": 0, "next": "责任科室", "clause_refs": ["CS18-18-1", "CS18-18-6"], "revision": 1, "finding_ids": [], "issued_at": "2026-11-16 09:20", "report_count": 0},
+    {"task_id": "ZD-示例-06", "dept_code": "药剂科", "dept_name": "药剂科", "evidence_mode": "系统取数", "deadline": "2026-11-27 18:00", "state": "执行中", "overdue_days": 0, "next": "责任科室", "clause_refs": ["CS18-16-2"], "revision": 1, "finding_ids": [], "basis_issue": "检查项 CS18-16-2 未抄录条款要求原文，依据校验不通过，不进人工确认清单", "issued_at": "2026-11-16 09:25", "report_count": 1},
+    {"task_id": "ZD-示例-07", "dept_code": "药剂科", "dept_name": "药剂科", "evidence_mode": "材料上报", "deadline": "2026-11-27 18:00", "state": "执行中", "overdue_days": 0, "next": "责任科室", "clause_refs": ["CS18-99-9"], "revision": 1, "finding_ids": [], "basis_issue": "检查项 CS18-16-4 的依据 CS18-99-9 不在本院条款库内，不进人工确认清单", "issued_at": "2026-11-16 09:25", "report_count": 1},
+    {"task_id": "ZD-示例-08", "dept_code": "病案室", "dept_name": "病案室", "evidence_mode": "材料上报", "deadline": "2026-11-26 18:00", "state": "已撤回", "overdue_days": 0, "next": "质控科（重新派发）", "clause_refs": ["CS18-15-3"], "revision": 1, "finding_ids": [], "basis_issue": "回报事件被拒：当前状态 已撤回 不允许跃迁到 执行中", "issued_at": "2026-11-16 09:30", "report_count": 0}
+  ],
+  "findings": [
+    {
+      "finding_id": "F-ZD-示例-01-CS18-01-1", "batch_no": "示例批次", "task_id": "ZD-示例-01", "dept_code": "急诊医学科", "dept_name": "急诊医学科",
+      "check_item_code": "CS18-01-1", "check_item_name": "明确诊疗各阶段责任主体", "defect_type": "未明确责任主体",
+      "quote": "夜班首诊未写明各阶段责任医师，交班记录也未标注责任交接人",
+      "clause_ref": "CS18-01-1", "clause_basis": "国卫医发〔2018〕8号 一、首诊负责制度（二）1", "clause_text": "明确患者在诊疗过程中不同阶段的责任主体。",
+      "evidence_refs": ["急诊医学科-回报-v1.xlsx:行4", "急诊-首诊责任分工表（2026Q4）.xlsx:行12"], "evidence_lines": [12],
+      "model_meta": {"model": "qc-rule-catalog-v1", "base_url_host": "", "prompt_hash": "f1e2d3c4", "schema_hash": "a1b2c3d4", "latency_ms": 0, "retry_count": 0, "result_status": "rule-pass"},
+      "review_status": "待人工确认", "confirmed_by": "", "confirmed_at": "", "receipt_id": "",
+      "source_file": "急诊医学科-回报-v1.xlsx", "source_line": 4, "reporter": "急诊医学科 回报人", "occurred_at": "2026-11-19 09:20", "overdue_days": 0
+    },
+    {
+      "finding_id": "F-ZD-示例-01-CS18-01-3", "batch_no": "示例批次", "task_id": "ZD-示例-01", "dept_code": "急诊医学科", "dept_name": "急诊医学科",
+      "check_item_code": "CS18-01-3", "check_item_name": "首诊医疗记录可追溯", "defect_type": "（回报未填缺陷类型·待人工确认）",
+      "quote": "抽查 10 份急诊病历首页，有 3 份未记录接诊医师交接时间（缺陷类型待科室补填）",
+      "clause_ref": "CS18-01-3", "clause_basis": "国卫医发〔2018〕8号 一、首诊负责制度（二）3", "clause_text": "首诊医师应当作好医疗记录，保障医疗行为可追溯。",
+      "evidence_refs": ["急诊医学科-回报-v1.xlsx:行5", "急诊-病历首页抽查表.csv:行7"], "evidence_lines": [7],
+      "model_meta": {"model": "qc-rule-catalog-v1", "base_url_host": "", "prompt_hash": "f1e2d3c4", "schema_hash": "a1b2c3d4", "latency_ms": 0, "retry_count": 0, "result_status": "rule-pass"},
+      "review_status": "待人工确认", "confirmed_by": "", "confirmed_at": "", "receipt_id": "",
+      "source_file": "急诊医学科-回报-v1.xlsx", "source_line": 5, "reporter": "急诊医学科 回报人", "occurred_at": "2026-11-19 09:35", "overdue_days": 0
+    },
+    {
+      "finding_id": "F-ZD-示例-02-CS18-07-1", "batch_no": "示例批次", "task_id": "ZD-示例-02", "dept_code": "重症医学科", "dept_name": "重症医学科",
+      "check_item_code": "CS18-07-1", "check_item_name": "明确急危重患者范围", "defect_type": "危重患者范围未成文",
+      "quote": "台账未按要点列明急危重患者判定范围，仅有床位号",
+      "clause_ref": "CS18-07-1", "clause_basis": "国卫医发〔2018〕8号 七、急危重患者抢救制度（二）1", "clause_text": "医疗机构及临床科室应当明确急危重患者的范围，包括但不限于出现以下情形的患者：病情危重，不立即处置可能存在危及生命或出现重要脏器功能严重损害；生命体征不稳定并有恶化倾向等。",
+      "evidence_refs": ["重症医学科-回报-v1.csv:行2", "重症-危重患者台账.xlsx:行4"], "evidence_lines": [4],
+      "model_meta": {"model": "qc-rule-catalog-v1", "base_url_host": "", "prompt_hash": "f1e2d3c4", "schema_hash": "a1b2c3d4", "latency_ms": 0, "retry_count": 0, "result_status": "rule-pass"},
+      "review_status": "待人工确认", "confirmed_by": "", "confirmed_at": "", "receipt_id": "",
+      "source_file": "重症医学科-回报-v1.csv", "source_line": 2, "reporter": "冼昶霖", "occurred_at": "2026-11-19 10:12", "overdue_days": 3
+    },
+    {
+      "finding_id": "F-ZD-示例-02-CS18-07-4", "batch_no": "示例批次", "task_id": "ZD-示例-02", "dept_code": "重症医学科", "dept_name": "重症医学科",
+      "check_item_code": "CS18-07-4", "check_item_name": "抢救记录 6 小时内记入病历", "defect_type": "抢救记录超时",
+      "quote": "本月 2 例抢救记录超过 6 小时才记入病历，且未写明主持抢救医师",
+      "clause_ref": "CS18-07-4", "clause_basis": "国卫医发〔2018〕8号 七、急危重患者抢救制度（二）4", "clause_text": "抢救完成后6小时内应当将抢救记录记入病历，记录时间应具体到分钟，主持抢救的人员应当审核并签字。",
+      "evidence_refs": ["重症医学科-回报-v1.csv:行3", "重症-抢救记录本（含生僻字 龘 𬭶）.xlsx:行31"], "evidence_lines": [31],
+      "model_meta": {"model": "qc-rule-catalog-v1", "base_url_host": "", "prompt_hash": "f1e2d3c4", "schema_hash": "a1b2c3d4", "latency_ms": 0, "retry_count": 0, "result_status": "rule-pass"},
+      "review_status": "待人工确认", "confirmed_by": "", "confirmed_at": "", "receipt_id": "",
+      "source_file": "重症医学科-回报-v1.csv", "source_line": 3, "reporter": "冼昶霖", "occurred_at": "2026-11-19 10:05", "overdue_days": 3
+    }
+  ],
+  "audits": [
+    {"time": "2026-11-16 09:00", "actor": "督查专员 E1024", "action": "状态推进", "from": "已下发", "to": "已派发", "detail": "派发 事件推进状态 已下发 → 已派发"},
+    {"time": "2026-11-16 09:05", "actor": "督查专员 E1024", "action": "状态推进", "from": "已下发", "to": "已派发", "detail": "派发 事件推进状态 已下发 → 已派发"},
+    {"time": "2026-11-16 11:30", "actor": "督查专员 E1024", "action": "撤回", "from": "已派发", "to": "已撤回", "detail": "科室申请撤回，改期后重新派发"},
+    {"time": "2026-11-19 10:12", "actor": "重症医学科 回报人", "action": "状态推进", "from": "已派发", "to": "执行中", "detail": "回报 事件推进状态 已派发 → 执行中"},
+    {"time": "2026-11-19 11:05", "actor": "药剂科 回报人", "action": "依据校验不通过", "from": "执行中", "to": "执行中", "detail": "检查项 CS18-16-2 未抄录条款要求原文"},
+    {"time": "2026-11-19 11:12", "actor": "药剂科 回报人", "action": "依据校验不通过", "from": "执行中", "to": "执行中", "detail": "检查项 CS18-16-4 的依据 CS18-99-9 不在本院条款库内"},
+    {"time": "2026-11-19 14:20", "actor": "病案室 回报人", "action": "非法跃迁被拒", "from": "已撤回", "to": "执行中", "detail": "回报 事件被拒：当前状态 已撤回 不允许跃迁到 执行中"},
+    {"time": "2026-11-21 08:40", "actor": "调度器", "action": "到期派生", "from": "执行中", "to": "已逾期", "detail": "now 2026-11-21 09:00 晚于 deadline 2026-11-18 18:00，派生已逾期 3 天"}
+  ],
+  "urge_drafts": [
+    {"batch_no": "示例批次", "dept_name": "重症医学科", "task_ids": ["ZD-示例-02"], "max_overdue_days": 3, "text": "【催办】重症医学科：批次 示例批次 有 1 张检查单已超期（最久 3 天，涉及单号 ZD-示例-02）。请核对本科室整改进展并于今日 17:00 前回报，逾期项将记入督查台账。"},
+    {"batch_no": "示例批次", "dept_name": "检验科", "task_ids": ["ZD-示例-04"], "max_overdue_days": 1, "text": "【催办】检验科：批次 示例批次 有 1 张检查单已超期（最久 1 天，涉及单号 ZD-示例-04）。请核对本科室整改进展并于今日 17:00 前回报，逾期项将记入督查台账。"}
+  ]
+}

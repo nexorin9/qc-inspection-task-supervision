@@ -1,0 +1,32 @@
+# 运行期与构建产物
+.env
+.env.*
+!.env.example
+data/
+logs/
+out/
+tmp/
+temp/
+dist/
+build/
+coverage/
+target/
+node_modules/
+.next/
+.nuxt/
+
+# 缓存与临时文件
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+*.log
+*.tmp
+*.temp
+
+# round 元数据（不属于产品代码）
+score.json
+
+# 注意：qrcode.jpg 是 README「关注我们」区块引用的图片，不得排除

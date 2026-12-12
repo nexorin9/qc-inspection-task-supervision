@@ -1,0 +1,268 @@
+/* ============================================================================
+ * 质控检查任务督办系统 · 设计令牌（design tokens）
+ *
+ * 唯一真源：design-system/tokens.css —— 改颜色 / 字号 / 间距 / 圆角 / 阴影 / 时长
+ * 只改本文件，不要改调用处。调用处（web/styles.css 等）只允许出现 var(--…)，
+ * 例外仅 0、1px、100%。
+ *
+ * 硬约束：uis/UI_BASELINE.md《医院信息系统视觉基线 v1》
+ * 视觉北极星：像医院纸质交班本的结构 —— 谁欠、欠什么、欠多久在同一视觉层；
+ *             本产品自己的那一下是「超期天数 16px 只在『本批还欠着的检查单』这一列放大」。
+ *
+ * 分层：L1 原始层（唯一允许出现色值的地方）→ L2 语义层（界面只准用这层）
+ *       → L3 组件层 → L4 全局基线（焦点可见 / 动效降级 / 数字等宽）
+ * ========================================================================== */
+
+/* ---------------------------------------------------------------------------
+ * L1 原始层 · primitives
+ * 全文件只有这一段允许出现具体色值。
+ * ------------------------------------------------------------------------- */
+:root {
+  /* 品牌（机构识别色方向：深蓝，饱和度受控，只用于主按钮 / 选中态 / 关键数据） */
+  --c-brand-50: #EFF6FF;
+  --c-brand-100: #DBEAFE;
+  --c-brand-700: #1D4ED8;
+  --c-brand-800: #1E40AF;
+  --c-brand-900: #1E3A8A;
+
+  /* 中性 */
+  --c-neutral-0: #FFFFFF;
+  --c-neutral-50: #F7F8F8;
+  --c-neutral-100: #F1F3F4;
+  --c-neutral-200: #E3E7EA;
+  --c-neutral-400: #98A2AC;
+  --c-neutral-500: #5B6670;
+  --c-neutral-900: #1A1F24;
+
+  /* 语义四色（状态专用，不得挪用为装饰） */
+  --c-danger-600: #B42318;
+  --c-danger-50: #FEF3F2;
+  --c-warning-600: #B54708;
+  --c-warning-50: #FFFAEB;
+  --c-success-600: #067647;
+  --c-success-50: #ECFDF3;
+  --c-info-600: #175CD3;
+  --c-info-50: #EFF8FF;
+
+  /* 透明遮罩（浮层 / 抽屉） */
+  --c-overlay: rgba(16, 24, 40, 0.45);
+  /* 阴影用墨色 */
+  --c-ink-08: rgba(16, 24, 40, 0.08);
+  --c-ink-12: rgba(16, 24, 40, 0.12);
+}
+
+/* ---------------------------------------------------------------------------
+ * L2 语义层 · semantic（界面里只准引用这一层）
+ * ------------------------------------------------------------------------- */
+:root {
+  /* 表面 */
+  --color-page: var(--c-neutral-50);
+  --color-surface: var(--c-neutral-0);
+  --color-surface-sunken: var(--c-neutral-100);
+  --color-surface-subtle: var(--c-brand-50);
+  --color-surface-hover: var(--c-neutral-100);
+  --color-overlay: var(--c-overlay);
+
+  /* 描边 */
+  --color-border: var(--c-neutral-200);
+  --color-border-strong: var(--c-neutral-400);
+  --color-border-brand: var(--c-brand-100);
+
+  /* 文字 */
+  --color-text: var(--c-neutral-900);
+  --color-text-secondary: var(--c-neutral-500);
+  --color-text-placeholder: var(--c-neutral-400);
+  --color-text-inverse: var(--c-neutral-0);
+  --color-text-brand: var(--c-brand-900);
+
+  /* 主色 */
+  --color-primary: var(--c-brand-800);
+  --color-primary-hover: var(--c-brand-700);
+  --color-primary-active: var(--c-brand-900);
+  --color-primary-subtle: var(--c-brand-100);
+  --color-primary-text: var(--c-brand-900);
+  --color-on-primary: var(--c-neutral-0);
+
+  /* 语义四色 */
+  --color-danger: var(--c-danger-600);
+  --color-danger-subtle: var(--c-danger-50);
+  --color-danger-text: var(--c-danger-600);
+  --color-warning: var(--c-warning-600);
+  --color-warning-subtle: var(--c-warning-50);
+  --color-warning-text: var(--c-warning-600);
+  --color-success: var(--c-success-600);
+  --color-success-subtle: var(--c-success-50);
+  --color-success-text: var(--c-success-600);
+  --color-info: var(--c-info-600);
+  --color-info-subtle: var(--c-info-50);
+  --color-info-text: var(--c-info-600);
+
+  /* 焦点环（与主色不同的一档，比正文对比度更高） */
+  --color-ring: var(--c-brand-900);
+
+  /* 字体族 */
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC",
+    "Source Han Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Courier New", monospace;
+
+  /* 字号阶梯（基数 14，界面密度高于内容站；单位 rem，跟随浏览器字号偏好） */
+  --font-size-root: 100%;
+  --text-2xs: 0.6875rem; /* 11px 辅助标记、单位、图表轴标签 */
+  --text-xs: 0.75rem;    /* 12px 表头、辅助说明、标签 */
+  --text-sm: 0.8125rem;  /* 13px 表格正文、紧凑列表 */
+  --text-base: 0.875rem; /* 14px 正文、表单、按钮 */
+  --text-lg: 1rem;       /* 16px 区块标题、强调正文（含超期天数） */
+  --text-xl: 1.25rem;    /* 20px 页面内小节标题 */
+  --text-2xl: 1.625rem;  /* 26px 页面主标题 */
+  --text-3xl: 2rem;      /* 32px 概览数字、大屏标题 */
+
+  /* 行高 */
+  --leading-tight: 1.25;   /* 标题 */
+  --leading-normal: 1.5;   /* 正文 */
+  --leading-table: 1.35;   /* 表格 */
+  --leading-number: 1.1;   /* 数字卡片 */
+
+  /* 字重（中文 700 以上会糊，只用 400/500/600） */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  /* 字距（分组小标题用宽字距，正文不用） */
+  --tracking-wide: 0.04em;
+
+  /* 间距（4 基数，8 为主格） */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* 圆角 */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-pill: 999px;
+
+  /* 阴影（只三级：卡片 / 浮层 / 模态） */
+  --shadow-1: 0 1px 2px var(--c-ink-08);
+  --shadow-2: 0 4px 12px var(--c-ink-12);
+  --shadow-3: 0 12px 32px var(--c-ink-12);
+
+  /* 动效时长（四档） */
+  --dur-1: 120ms; /* 按钮、开关、勾选 */
+  --dur-2: 180ms; /* 悬停、展开、tooltip、徽标更新 */
+  --dur-3: 240ms; /* 面板、抽屉、弹窗 */
+  --dur-4: 320ms; /* 路由切换、视图过渡 */
+
+  /* 缓动 */
+  --ease-in: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-out: cubic-bezier(0.4, 0, 1, 1);
+  --ease-inout: ease-in-out;
+
+  /* 版面 */
+  --sidebar-width: 240px;
+  --sidebar-width-rail: 64px;
+  --drawer-width: 400px;
+  --content-max-width: 1280px;
+  --header-height: 56px;
+  --row-height: 36px;
+  --row-height-compact: 32px;
+  --row-height-clickable: 44px;
+  --table-header-height: 40px;
+  --control-height-sm: 28px;
+  --control-height: 32px;
+  --control-height-lg: 44px;
+  /* 图标尺寸（Lucide 内联 SVG 两档：16 / 20） */
+  --icon-size-sm: 16px;
+  --icon-size-md: 20px;
+
+  /* 层级 */
+  --z-drawer: 30;
+  --z-modal: 40;
+  --z-toast: 50;
+}
+
+/* ---------------------------------------------------------------------------
+ * L3 组件层 · component（把语义层收成组件可直接用的值）
+ * ------------------------------------------------------------------------- */
+:root {
+  /* 按钮 */
+  --button-primary-bg: var(--color-primary);
+  --button-primary-bg-hover: var(--color-primary-hover);
+  --button-primary-bg-active: var(--color-primary-active);
+  --button-primary-text: var(--color-on-primary);
+  --button-secondary-bg: var(--color-surface);
+  --button-secondary-border: var(--color-border);
+  --button-secondary-text: var(--color-text);
+  --button-danger-bg: var(--color-danger);
+  --button-danger-text: var(--color-text-inverse);
+  --button-disabled-bg: var(--color-surface-sunken);
+  --button-disabled-text: var(--color-text-placeholder);
+
+  /* 状态徽标（颜色永远配文字，不靠颜色单独承载含义） */
+  --badge-overdue-bg: var(--color-danger-subtle);
+  --badge-overdue-text: var(--color-danger-text);
+  --badge-pending-bg: var(--color-warning-subtle);
+  --badge-pending-text: var(--color-warning-text);
+  --badge-closed-bg: var(--color-success-subtle);
+  --badge-closed-text: var(--color-success-text);
+  --badge-neutral-bg: var(--color-surface-sunken);
+  --badge-neutral-text: var(--color-text-secondary);
+
+  /* 表格 */
+  --table-header-bg: var(--color-surface-sunken);
+  --table-header-text: var(--color-text-secondary);
+  --table-row-hover-bg: var(--c-brand-50);
+  --table-row-selected-bg: var(--color-primary-subtle);
+  --table-border: var(--color-border);
+  --table-number-align: right;
+
+  /* 左导航条目 */
+  --nav-item-bg-hover: var(--color-surface-hover);
+  --nav-item-bg-active: var(--color-primary-subtle);
+  --nav-item-text-active: var(--color-primary-text);
+
+  /* 焦点环 */
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 2px;
+}
+
+/* ---------------------------------------------------------------------------
+ * L4 全局基线 · base（焦点可见 / 动效降级 / 数字等宽）
+ * ------------------------------------------------------------------------- */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-ring);
+  outline-offset: var(--focus-ring-offset);
+}
+
+html {
+  font-size: var(--font-size-root);
+}
+
+/* 数字与编码列等宽对齐（表格数值列必加） */
+.num,
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 动效降级：时长归零，位移类动效只保留透明度 */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-1: 0ms;
+    --dur-2: 0ms;
+    --dur-3: 0ms;
+    --dur-4: 0ms;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: var(--dur-1) !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: var(--dur-1) !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>七态样例板 · 质控检查任务督办系统</title>
+<!--
+  界面骨架自检面板：默认 / 悬停 / 按下 / 焦点可见 / 禁用 / 加载 / 空与错，
+  每一态都有可直接截图的样例数据块。样式与主界面共用同一份令牌与样式表。
+-->
+<link rel="stylesheet" href="/design-system/tokens.css">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body class="statespage">
+<a class="skip-link" href="#gallery">跳到样例板</a>
+
+<header class="stateshead">
+  <div class="stateshead__text">
+    <p class="stateshead__eyebrow">质控检查任务督办系统 · 界面骨架</p>
+    <h1 class="stateshead__title">七态样例板</h1>
+    <p class="stateshead__desc">
+      每一态都有可直接截图的样例数据块：默认 / 悬停 / 按下 / 焦点可见 / 禁用 / 加载 / 空与错。
+      样例数据取自演示批次「示例批次」，本轮只搭结构与状态，不接业务逻辑。
+    </p>
+  </div>
+  <a class="btn btn--ghost" href="/">回到主屏</a>
+</header>
+
+<section class="gallery" id="gallery" aria-labelledby="gallery-title">
+  <div class="gallery__head">
+    <h2 class="gallery__title" id="gallery-title">界面骨架自检 · 七态样例板</h2>
+    <p class="gallery__desc">
+      默认 / 悬停 / 按下 / 焦点可见 / 禁用 / 加载 / 空与错，每一态都有可直接截图的样例块。
+      样例数据取自演示批次「示例批次」，本轮只搭结构与状态，不接业务逻辑。
+    </p>
+  </div>
+
+  <div class="gallery__grid">
+    <section class="statecard">
+      <h3 class="statecard__title">1 · 默认</h3>
+      <div class="statecard__body">
+        <div class="statecard__row">
+          <button type="button" class="btn btn--primary">拉取本批检查单</button>
+          <button type="button" class="btn btn--ghost">导出本批进度表</button>
+        </div>
+        <div class="statecard__row">
+          <span class="badge badge--overdue">已逾期 3 天</span>
+          <span class="badge badge--pending">待人工确认</span>
+          <span class="badge badge--closed">已关闭</span>
+          <span class="badge badge--neutral">已派发</span>
+        </div>
+        <div class="statecard__row statecard__row--table">
+          <span class="cell cell--task">ZD-示例-02</span>
+          <span class="cell cell--dept">重症医学科</span>
+          <span class="cell cell--clause">CS18-07-1 / CS18-07-4</span>
+          <span class="cell cell--state"><span class="badge badge--overdue">已逾期</span></span>
+          <span class="cell cell--overdue num">3</span>
+          <span class="cell cell--next">质控科</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="statecard">
+      <h3 class="statecard__title">2 · 悬停</h3>
+      <div class="statecard__body">
+        <div class="statecard__row">
+          <button type="button" class="btn btn--primary is-hover">拉取本批检查单</button>
+          <button type="button" class="btn btn--ghost is-hover">导出本批进度表</button>
+        </div>
+        <div class="statecard__row statecard__row--table">
+          <span class="cell cell--task">ZD-示例-02</span>
+          <span class="cell cell--dept">重症医学科</span>
+          <span class="cell cell--clause">CS18-07-1 / CS18-07-4</span>
+          <span class="cell cell--state"><span class="badge badge--overdue">已逾期</span></span>
+          <span class="cell cell--overdue num">3</span>
+          <span class="cell cell--next">质控科</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="statecard">
+      <h3 class="statecard__title">3 · 按下</h3>
+      <div class="statecard__body">
+        <div class="statecard__row">
+          <button type="button" class="btn btn--primary is-pressed">拉取本批检查单</button>
+          <button type="button" class="btn btn--ghost is-pressed">导出本批进度表</button>
+        </div>
+        <p class="statecard__note">按下位移 1px，时长 120ms。</p>
+      </div>
+    </section>
+
+    <section class="statecard">
+      <h3 class="statecard__title">4 · 焦点可见</h3>
+      <div class="statecard__body">
+        <div class="statecard__row">
+          <button type="button" class="btn btn--primary is-focus">拉取本批检查单</button>
+          <button type="button" class="btn btn--ghost is-focus">导出本批进度表</button>
+        </div>
+        <div class="statecard__row">
+          <span class="cell cell--clause is-focus">CS18-07-1 / CS18-07-4</span>
+        </div>
+        <p class="statecard__note">焦点环 2px + 2px 偏移，键盘 Tab 可达。</p>
+      </div>
+    </section>
+
+    <section class="statecard">
+      <h3 class="statecard__title">5 · 禁用</h3>
+      <div class="statecard__body">
+        <div class="statecard__row">
+          <button type="button" class="btn btn--primary" disabled>确认并写回</button>
+          <button type="button" class="btn btn--ghost" disabled>导出本批进度表</button>
+        </div>
+        <div class="statecard__row statecard__row--table">
+          <span class="cell cell--task is-disabled">ZD-示例-08</span>
+          <span class="cell cell--dept is-disabled">病案室</span>
+          <span class="cell cell--clause is-disabled">CS18-15-3</span>
+          <span class="cell cell--state"><span class="badge badge--neutral is-disabled">已撤回</span></span>
+          <span class="cell cell--overdue num is-disabled">—</span>
+          <span class="cell cell--next is-disabled">质控科（重新派发）</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="statecard">
+      <h3 class="statecard__title">6 · 加载</h3>
+      <div class="statecard__body">
+        <div class="statecard__row">
+          <button type="button" class="btn btn--primary" aria-busy="true" disabled>
+            <span>拉取中…</span>
+          </button>
+        </div>
+        <div class="statecard__row statecard__row--table">
+          <span class="skeleton__cell skeleton__cell--w1"></span>
+          <span class="skeleton__cell skeleton__cell--w2"></span>
+          <span class="skeleton__cell skeleton__cell--w4"></span>
+          <span class="skeleton__cell skeleton__cell--w2"></span>
+          <span class="skeleton__cell skeleton__cell--w1"></span>
+          <span class="skeleton__cell skeleton__cell--w3"></span>
+        </div>
+        <p class="statecard__note">骨架屏静默占位，不假装已有数据。</p>
+      </div>
+    </section>
+
+    <section class="statecard statecard--wide">
+      <h3 class="statecard__title">7 · 空与错</h3>
+      <div class="statecard__body statecard__body--split">
+        <div class="placeholder">
+          <svg class="icon icon--md placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="22 12 16 12 14 15 10 15 8 12 2 12"></polyline>
+            <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"></path>
+          </svg>
+          <p class="placeholder__title">本批还没有拉取检查单</p>
+          <p class="placeholder__desc">填入批次号后点「拉取本批检查单」，拉到的单子会出现在这里。</p>
+          <button type="button" class="btn btn--primary">拉取本批检查单</button>
+        </div>
+        <div class="placeholder placeholder--error">
+          <svg class="icon icon--md placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"></path>
+            <path d="M12 9v4"></path><path d="M12 17h.01"></path>
+          </svg>
+          <p class="placeholder__title">质控系统返回 401，令牌可能已过期</p>
+          <p class="placeholder__desc">本窗口已切到只读本地缓存，重新授权后自动恢复拉取；已有结论不受影响。</p>
+          <p class="placeholder__code">错误码 QC_AUTH_401 · 请求 2026-11-21 08:40:12</p>
+          <div class="placeholder__actions">
+            <button type="button" class="btn btn--primary">重新授权</button>
+            <button type="button" class="btn btn--ghost">查看本地缓存</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</section>
+
+<script src="/app.js"></script>
+</body>
+</html>

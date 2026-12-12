@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>质控检查任务督办系统</title>
+<!--
+  界面骨架（灰度）：本轮只搭结构与状态，不接业务逻辑。
+  样式规则：颜色 / 字号 / 间距 / 圆角 / 阴影 / 时长一律取自 design-system/tokens.css，
+  本目录（web/）内除 0 / 1px / 100% 外不出现裸色值与裸字号。
+  图标：Lucide 内联 SVG（禁 emoji 当图标）。
+-->
+<link rel="stylesheet" href="/design-system/tokens.css">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#task-table">跳到检查单主表</a>
+
+<div class="app" id="app">
+
+  <!-- ── 左导航 ───────────────────────────────────────────────────── -->
+  <aside class="sidebar" aria-label="主导航">
+    <div class="brand">
+      <span class="brand__mark" aria-hidden="true">
+        <svg class="icon icon--md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m3 17 2 2 4-4"></path><path d="m3 7 2 2 4-4"></path>
+          <path d="M13 6h8"></path><path d="M13 12h8"></path><path d="M13 18h8"></path>
+        </svg>
+      </span>
+      <span class="brand__text">
+        <strong class="brand__title">质控检查任务督办</strong>
+        <span class="brand__sub">院质控办 · 督查专员</span>
+      </span>
+    </div>
+
+    <nav class="nav" aria-label="视图切换">
+      <p class="nav__group">本批工作</p>
+      <button type="button" class="nav__item is-active" data-view="batch" aria-current="page">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect width="8" height="4" x="8" y="2" rx="1"></rect>
+          <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+          <path d="M12 11h4"></path><path d="M12 16h4"></path>
+        </svg>
+        <span class="nav__text">本批检查单</span>
+        <span class="nav__count nav__count--num">8</span>
+      </button>
+      <button type="button" class="nav__item" data-view="due">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline>
+        </svg>
+        <span class="nav__text">到期与超期</span>
+        <span class="nav__count nav__count--num nav__count--danger">2</span>
+      </button>
+      <button type="button" class="nav__item" data-view="urge">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path>
+          <path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path>
+        </svg>
+        <span class="nav__text">催办清单</span>
+        <span class="nav__count nav__count--num">5</span>
+      </button>
+
+      <p class="nav__group">留痕</p>
+      <button type="button" class="nav__item" data-view="audit">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M15 12h-5"></path><path d="M15 8h-5"></path>
+          <path d="M19 17V5a2 2 0 0 0-2-2H4"></path>
+          <path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"></path>
+        </svg>
+        <span class="nav__text">审计链</span>
+        <span class="nav__count nav__count--num">20</span>
+      </button>
+    </nav>
+
+    <div class="sidebar__foot">
+      <p class="nav__group">骨架自检</p>
+      <a class="statuslink" href="/states.html">七态样例板（默认 / 悬停 / 按下 / 焦点 / 禁用 / 加载 / 空与错）</a>
+      <p class="nav__group">常驻状态</p>
+      <p class="statusline">
+        <span class="statusdot statusdot--ok" id="conn-dot" aria-hidden="true"></span>
+        <span class="statusline__text" id="conn-label">已连接院内质控系统</span>
+      </p>
+      <p class="statusline">
+        <span class="statusdot statusdot--idle" aria-hidden="true"></span>
+        <span class="statusline__text" id="last-scan">上次扫描 2026-11-21 08:40</span>
+      </p>
+      <details class="maint">
+        <summary>维护操作（需二次确认）</summary>
+        <button type="button" class="maint__action" id="btn-withdraw">撤回检查单</button>
+        <button type="button" class="maint__action" id="btn-batch-confirm">批量确认写回</button>
+        <button type="button" class="maint__action" id="btn-clear-cache">清空本批缓存</button>
+      </details>
+    </div>
+  </aside>
+
+  <!-- ── 主区：页头 + 视图 ────────────────────────────────────────── -->
+  <main class="main" id="main-region">
+    <header class="page-header">
+      <div class="page-header__text">
+        <p class="page-header__eyebrow" id="page-eyebrow">批次 示例批次 · 口径版本 CS2021.1</p>
+        <h1 class="page-header__title" id="view-title">本批还欠着的检查单</h1>
+        <p class="page-header__desc" id="view-desc">
+          2026-11-16 09:00 派发 8 张院级核心制度检查单；2 张已逾期，最急的一张超期 3 天。点任意一行看条款出处与证据行号。
+        </p>
+      </div>
+      <div class="page-header__actions">
+        <button type="button" class="btn btn--ghost" id="btn-export">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line>
+          </svg>
+          <span>导出本批进度表</span>
+        </button>
+        <button type="button" class="btn btn--primary" id="btn-pull">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path>
+            <path d="M21 3v5h-5"></path>
+            <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path>
+            <path d="M8 16H3v5"></path>
+          </svg>
+          <span id="btn-pull-text">拉取本批检查单</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- 离线横幅：加载失败时切到本地缓存，状态带文字不靠颜色 -->
+    <p class="offline-banner" id="offline-banner" role="status" hidden>离线 · 显示本地缓存</p>
+
+    <!-- 加载反馈：>400ms 骨架在表格区；>2s 追加进度条与文案 -->
+    <div class="load-progress" id="load-progress" role="status" aria-live="polite" hidden>
+      <p class="load-progress__text">正在拉取本批检查单</p>
+      <div class="load-progress__track" aria-hidden="true">
+        <span class="load-progress__bar" id="load-progress-bar"></span>
+      </div>
+    </div>
+
+    <!-- 视图 1/2/3：本批检查单 / 到期与超期 / 催办清单（同一张表，不同切片） -->
+    <section class="view" id="view-tasks" aria-labelledby="view-title">
+      <div class="card">
+        <div class="card__head">
+          <h2 class="card__title" id="table-title">本批检查单</h2>
+          <p class="card__meta" id="table-meta">共 8 张 · 已逾期 2 张 · 待科室回报 5 张</p>
+        </div>
+        <div class="tablewrap">
+          <table class="task-table" id="task-table">
+            <caption class="visually-hidden">本批检查单：检查单号、责任科室、制度条款出处、当前状态、超期天数、下一步该谁动</caption>
+            <thead>
+              <tr>
+                <th scope="col" class="col-task">检查单号</th>
+                <th scope="col" class="col-dept">责任科室</th>
+                <th scope="col" class="col-clause">制度条款出处</th>
+                <th scope="col" class="col-state">当前状态</th>
+                <th scope="col" class="col-overdue num">超期天数</th>
+                <th scope="col" class="col-next">下一步该谁动</th>
+              </tr>
+            </thead>
+            <tbody id="task-rows"></tbody>
+          </table>
+
+          <!-- 加载态：骨架屏（静默占位，不假装有数据） -->
+          <div class="skeleton" id="task-skeleton" hidden aria-hidden="true">
+            <div class="skeleton__row"><span class="skeleton__cell skeleton__cell--w1"></span><span class="skeleton__cell skeleton__cell--w2"></span><span class="skeleton__cell skeleton__cell--w4"></span><span class="skeleton__cell skeleton__cell--w2"></span><span class="skeleton__cell skeleton__cell--w1"></span><span class="skeleton__cell skeleton__cell--w3"></span></div>
+            <div class="skeleton__row"><span class="skeleton__cell skeleton__cell--w1"></span><span class="skeleton__cell skeleton__cell--w2"></span><span class="skeleton__cell skeleton__cell--w4"></span><span class="skeleton__cell skeleton__cell--w2"></span><span class="skeleton__cell skeleton__cell--w1"></span><span class="skeleton__cell skeleton__cell--w3"></span></div>
+            <div class="skeleton__row"><span class="skeleton__cell skeleton__cell--w1"></span><span class="skeleton__cell skeleton__cell--w2"></span><span class="skeleton__cell skeleton__cell--w4"></span><span class="skeleton__cell skeleton__cell--w2"></span><span class="skeleton__cell skeleton__cell--w1"></span><span class="skeleton__cell skeleton__cell--w3"></span></div>
+            <div class="skeleton__row"><span class="skeleton__cell skeleton__cell--w1"></span><span class="skeleton__cell skeleton__cell--w2"></span><span class="skeleton__cell skeleton__cell--w4"></span><span class="skeleton__cell skeleton__cell--w2"></span><span class="skeleton__cell skeleton__cell--w1"></span><span class="skeleton__cell skeleton__cell--w3"></span></div>
+            <div class="skeleton__row"><span class="skeleton__cell skeleton__cell--w1"></span><span class="skeleton__cell skeleton__cell--w2"></span><span class="skeleton__cell skeleton__cell--w4"></span><span class="skeleton__cell skeleton__cell--w2"></span><span class="skeleton__cell skeleton__cell--w1"></span><span class="skeleton__cell skeleton__cell--w3"></span></div>
+          </div>
+
+          <!-- 空态：没拉取到本批检查单 -->
+          <div class="placeholder" id="task-empty" hidden>
+            <svg class="icon icon--md placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="22 12 16 12 14 15 10 15 8 12 2 12"></polyline>
+              <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"></path>
+            </svg>
+            <p class="placeholder__title">本批还没有拉取检查单</p>
+            <p class="placeholder__desc">填入批次号后点「拉取本批检查单」，拉到的单子会出现在这里。</p>
+            <button type="button" class="btn btn--primary" id="empty-pull">拉取本批检查单</button>
+          </div>
+
+          <!-- 错态：按错误码给具体说法与下一步 -->
+          <div class="placeholder placeholder--error" id="task-error" hidden>
+            <svg class="icon icon--md placeholder__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"></path>
+              <path d="M12 9v4"></path><path d="M12 17h.01"></path>
+            </svg>
+            <p class="placeholder__title" id="error-title">质控系统返回 401，令牌可能已过期</p>
+            <p class="placeholder__desc" id="error-desc">本窗口已切到只读本地缓存，重新授权后自动恢复拉取；已有结论不受影响。</p>
+            <p class="placeholder__code" id="error-code">错误码 QC_401 · 请求 2026-11-21 08:40:12</p>
+            <div class="placeholder__actions">
+              <button type="button" class="btn btn--primary" id="error-retry">重新授权</button>
+              <button type="button" class="btn btn--ghost" id="error-cache">查看本地缓存</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 催办话术草稿：按批次 + 科室聚合，只在「催办清单」视图出现 -->
+      <div class="card urge-card" id="urge-card" hidden>
+        <div class="card__head">
+          <h2 class="card__title">催办话术草稿</h2>
+          <p class="card__meta">按批次 + 科室聚合超期项，可直接复制发给责任科室</p>
+        </div>
+        <div class="urge-list" id="urge-list"></div>
+      </div>
+    </section>
+
+    <!-- 视图 4：审计链 -->
+    <section class="view" id="view-audit" hidden aria-labelledby="view-title">
+      <div class="card">
+        <div class="card__head">
+          <h2 class="card__title">审计链</h2>
+          <p class="card__meta">只增不改 · 每条含人员 / 时间 / 内容 / 前后状态</p>
+        </div>
+        <div class="tablewrap">
+          <table class="task-table task-table--audit" id="audit-table">
+            <caption class="visually-hidden">审计链：发生时间、操作人、动作、前状态、后状态、详情</caption>
+            <thead>
+              <tr>
+                <th scope="col" class="col-time">发生时间</th>
+                <th scope="col" class="col-actor">操作人</th>
+                <th scope="col" class="col-action">动作</th>
+                <th scope="col" class="col-from">前状态</th>
+                <th scope="col" class="col-to">后状态</th>
+                <th scope="col" class="col-detail">详情</th>
+              </tr>
+            </thead>
+            <tbody id="audit-rows"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── 详情抽屉 ─────────────────────────────────────────────────── -->
+  <aside class="drawer" id="drawer" aria-label="检查单详情">
+    <div class="drawer__head">
+      <div class="drawer__heading">
+        <p class="drawer__eyebrow" id="drawer-eyebrow">检查单 ZD-示例-02</p>
+        <h2 class="drawer__title" id="drawer-title">重症医学科</h2>
+      </div>
+      <button type="button" class="iconbtn" id="drawer-close" aria-label="关闭详情">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path><path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer__body">
+      <div class="drawer__states">
+        <span class="badge badge--overdue" id="drawer-state">已逾期 3 天</span>
+        <span class="badge badge--neutral" id="drawer-mode">口径 CS2021.1</span>
+      </div>
+
+      <section class="drawer__section">
+        <h3 class="drawer__section-title">制度条款出处</h3>
+        <ul class="clauselist" id="drawer-clauses"></ul>
+      </section>
+
+      <section class="drawer__section">
+        <h3 class="drawer__section-title">待人工确认的结论</h3>
+        <div class="finding" id="drawer-finding"></div>
+      </section>
+
+      <section class="drawer__section">
+        <h3 class="drawer__section-title">本单时间轴</h3>
+        <ol class="timeline" id="drawer-timeline"></ol>
+      </section>
+    </div>
+
+    <div class="drawer__foot">
+      <label class="checkline" for="confirm-check">
+        <input type="checkbox" id="confirm-check">
+        <span>我已人工复核，确认结论写回</span>
+      </label>
+      <label class="field" for="confirm-operator">
+        <span class="field__label">确认人工号</span>
+        <input class="field__input" id="confirm-operator" type="text" autocomplete="off" placeholder="填写工号，例如 E1024">
+      </label>
+      <p class="drawer__hint" id="confirm-hint">结论一律「待人工确认」；未勾选确认时按钮禁用，回执号仅在写回成功后展示。</p>
+      <button type="button" class="btn btn--primary" id="btn-confirm" disabled>确认并写回</button>
+      <button type="button" class="btn btn--ghost" id="btn-retry" hidden>重试写回</button>
+      <div class="confirm-result" id="confirm-result" role="status" hidden></div>
+    </div>
+  </aside>
+</div>
+
+<!-- 破坏性操作二次确认：原生 dialog，Esc 关闭，关闭后焦点回到触发按钮 -->
+<dialog class="confirm-dialog" id="confirm-dialog" aria-labelledby="confirm-dialog-title">
+  <h2 class="confirm-dialog__title" id="confirm-dialog-title">确认执行此操作</h2>
+  <p class="confirm-dialog__desc" id="confirm-dialog-desc"></p>
+  <p class="confirm-dialog__scope" id="confirm-dialog-scope"></p>
+  <div class="confirm-dialog__actions">
+    <button type="button" class="btn btn--ghost" id="confirm-dialog-cancel">取消</button>
+    <button type="button" class="btn btn--primary" id="confirm-dialog-ok">确认执行</button>
+  </div>
+</dialog>
+
+<script src="/app.js"></script>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

@@ -1,0 +1,558 @@
+{
+  "catalog_version": "CS2022.1",
+  "basis": {
+    "doc_title": "医疗质量安全核心制度要点",
+    "doc_number": "国卫医发〔2018〕8号",
+    "carrier": "东卫健发〔2021〕93号（转载全文）",
+    "carrier_file": "domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.html"
+  },
+  "version_registry": [
+    {
+      "catalog_version": "CS2021.1",
+      "effective_from": "2021-06-10",
+      "note": "东卫健发〔2021〕93号转载全文，最小可用版本（首批 20 条）"
+    },
+    {
+      "catalog_version": "CS2022.1",
+      "effective_from": "2022-01-01",
+      "note": "补充会诊、分级护理、术前讨论等制度分类"
+    },
+    {
+      "catalog_version": "CS2024.1",
+      "effective_from": "2024-01-01",
+      "note": "18 项核心制度基本要求全覆盖，现行版本"
+    }
+  ],
+  "clauses": [
+    {
+      "clause_ref": "CS18-01-1",
+      "catalog_version": "CS2022.1",
+      "system_no": 1,
+      "system_name": "首诊负责制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "明确患者在诊疗过程中不同阶段的责任主体。",
+      "basis": "国卫医发〔2018〕8号 一、首诊负责制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-01-2",
+      "catalog_version": "CS2022.1",
+      "system_no": 1,
+      "system_name": "首诊负责制度",
+      "level": "基本要求",
+      "item_no": "2",
+      "clause_text": "保障患者诊疗过程中诊疗服务的连续性。",
+      "basis": "国卫医发〔2018〕8号 一、首诊负责制度（二）2"
+    },
+    {
+      "clause_ref": "CS18-01-3",
+      "catalog_version": "CS2022.1",
+      "system_no": 1,
+      "system_name": "首诊负责制度",
+      "level": "基本要求",
+      "item_no": "3",
+      "clause_text": "首诊医师应当作好医疗记录，保障医疗行为可追溯。",
+      "basis": "国卫医发〔2018〕8号 一、首诊负责制度（二）3"
+    },
+    {
+      "clause_ref": "CS18-01-4",
+      "catalog_version": "CS2022.1",
+      "system_no": 1,
+      "system_name": "首诊负责制度",
+      "level": "基本要求",
+      "item_no": "4",
+      "clause_text": "非本医疗机构诊疗科目范围内疾病，应告知患者或其法定代理人，并建议患者前往相应医疗机构就诊。",
+      "basis": "国卫医发〔2018〕8号 一、首诊负责制度（二）4"
+    },
+    {
+      "clause_ref": "CS18-02-1",
+      "catalog_version": "CS2022.1",
+      "system_no": 2,
+      "system_name": "三级查房制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "医疗机构实行科主任领导下的三个不同级别的医师查房制度。三个不同级别的医师可以包括但不限于主任医师或副主任医师-主治医师-住院医师。",
+      "basis": "国卫医发〔2018〕8号 二、三级查房制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-02-2",
+      "catalog_version": "CS2022.1",
+      "system_no": 2,
+      "system_name": "三级查房制度",
+      "level": "基本要求",
+      "item_no": "2",
+      "clause_text": "遵循下级医师服从上级医师，所有医师服从科主任的工作原则。",
+      "basis": "国卫医发〔2018〕8号 二、三级查房制度（二）2"
+    },
+    {
+      "clause_ref": "CS18-02-3",
+      "catalog_version": "CS2022.1",
+      "system_no": 2,
+      "system_name": "三级查房制度",
+      "level": "基本要求",
+      "item_no": "3",
+      "clause_text": "医疗机构应当明确各级医师的医疗决策和实施权限。",
+      "basis": "国卫医发〔2018〕8号 二、三级查房制度（二）3"
+    },
+    {
+      "clause_ref": "CS18-02-4",
+      "catalog_version": "CS2022.1",
+      "system_no": 2,
+      "system_name": "三级查房制度",
+      "level": "基本要求",
+      "item_no": "4",
+      "clause_text": "医疗机构应当严格明确查房周期。工作日每天至少查房2次，非工作日每天至少查房1次，三级医师中最高级别的医师每周至少查房2次，中间级别的医师每周至少查房3次。术者必须亲自在术前和术后24小时内查房。",
+      "basis": "国卫医发〔2018〕8号 二、三级查房制度（二）4"
+    },
+    {
+      "clause_ref": "CS18-02-5",
+      "catalog_version": "CS2022.1",
+      "system_no": 2,
+      "system_name": "三级查房制度",
+      "level": "基本要求",
+      "item_no": "5",
+      "clause_text": "医疗机构应当明确医师查房行为规范，尊重患者、注意仪表、保护隐私、加强沟通、规范流程。",
+      "basis": "国卫医发〔2018〕8号 二、三级查房制度（二）5"
+    },
+    {
+      "clause_ref": "CS18-02-6",
+      "catalog_version": "CS2022.1",
+      "system_no": 2,
+      "system_name": "三级查房制度",
+      "level": "基本要求",
+      "item_no": "6",
+      "clause_text": "开展护理、药师查房的可参照上述规定执行。",
+      "basis": "国卫医发〔2018〕8号 二、三级查房制度（二）6"
+    },
+    {
+      "clause_ref": "CS18-03-1",
+      "catalog_version": "CS2022.1",
+      "system_no": 3,
+      "system_name": "会诊制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "按会诊范围，会诊分为机构内会诊和机构外会诊。机构内多学科会诊应当由医疗管理部门组织。",
+      "basis": "国卫医发〔2018〕8号 三、会诊制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-03-2",
+      "catalog_version": "CS2022.1",
+      "system_no": 3,
+      "system_name": "会诊制度",
+      "level": "基本要求",
+      "item_no": "2",
+      "clause_text": "按病情紧急程度，会诊分为急会诊和普通会诊。机构内急会诊应当在会诊请求发出后10分钟内到位，普通会诊应当在会诊发出后24小时内完成。",
+      "basis": "国卫医发〔2018〕8号 三、会诊制度（二）2"
+    },
+    {
+      "clause_ref": "CS18-03-3",
+      "catalog_version": "CS2022.1",
+      "system_no": 3,
+      "system_name": "会诊制度",
+      "level": "基本要求",
+      "item_no": "3",
+      "clause_text": "医疗机构应当统一会诊单格式及填写规范，明确各类会诊的具体流程。",
+      "basis": "国卫医发〔2018〕8号 三、会诊制度（二）3"
+    },
+    {
+      "clause_ref": "CS18-03-4",
+      "catalog_version": "CS2022.1",
+      "system_no": 3,
+      "system_name": "会诊制度",
+      "level": "基本要求",
+      "item_no": "4",
+      "clause_text": "原则上，会诊请求人员应当陪同完成会诊，会诊情况应当在会诊单中记录。会诊意见的处置情况应当在病程中记录。",
+      "basis": "国卫医发〔2018〕8号 三、会诊制度（二）4"
+    },
+    {
+      "clause_ref": "CS18-03-5",
+      "catalog_version": "CS2022.1",
+      "system_no": 3,
+      "system_name": "会诊制度",
+      "level": "基本要求",
+      "item_no": "5",
+      "clause_text": "前往或邀请机构外会诊，应当严格遵照国家有关规定执行。",
+      "basis": "国卫医发〔2018〕8号 三、会诊制度（二）5"
+    },
+    {
+      "clause_ref": "CS18-04-1",
+      "catalog_version": "CS2022.1",
+      "system_no": 4,
+      "system_name": "分级护理制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "医疗机构应当按照国家分级护理管理相关指导原则和护理服务工作标准，制定本机构分级护理制度。",
+      "basis": "国卫医发〔2018〕8号 四、分级护理制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-04-2",
+      "catalog_version": "CS2022.1",
+      "system_no": 4,
+      "system_name": "分级护理制度",
+      "level": "基本要求",
+      "item_no": "2",
+      "clause_text": "原则上，护理级别分为特级护理、一级护理、二级护理、三级护理4个级别。",
+      "basis": "国卫医发〔2018〕8号 四、分级护理制度（二）2"
+    },
+    {
+      "clause_ref": "CS18-04-3",
+      "catalog_version": "CS2022.1",
+      "system_no": 4,
+      "system_name": "分级护理制度",
+      "level": "基本要求",
+      "item_no": "3",
+      "clause_text": "医护人员应当根据患者病情和（或）自理能力变化动态调整护理级别。",
+      "basis": "国卫医发〔2018〕8号 四、分级护理制度（二）3"
+    },
+    {
+      "clause_ref": "CS18-04-4",
+      "catalog_version": "CS2022.1",
+      "system_no": 4,
+      "system_name": "分级护理制度",
+      "level": "基本要求",
+      "item_no": "4",
+      "clause_text": "患者护理级别应当明确标识。",
+      "basis": "国卫医发〔2018〕8号 四、分级护理制度（二）4"
+    },
+    {
+      "clause_ref": "CS18-05-1",
+      "catalog_version": "CS2022.1",
+      "system_no": 5,
+      "system_name": "值班和交接班制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "医疗机构应当建立全院性医疗值班体系，包括临床、医技、护理部门以及提供诊疗支持的后勤部门，明确值班岗位职责并保证常态运行。",
+      "basis": "国卫医发〔2018〕8号 五、值班和交接班制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-05-2",
+      "catalog_version": "CS2022.1",
+      "system_no": 5,
+      "system_name": "值班和交接班制度",
+      "level": "基本要求",
+      "item_no": "2",
+      "clause_text": "医疗机构实行医院总值班制度，有条件的医院可以在医院总值班外，单独设置医疗总值班和护理总值班。总值班人员需接受相应的培训并经考核合格。",
+      "basis": "国卫医发〔2018〕8号 五、值班和交接班制度（二）2"
+    },
+    {
+      "clause_ref": "CS18-05-3",
+      "catalog_version": "CS2022.1",
+      "system_no": 5,
+      "system_name": "值班和交接班制度",
+      "level": "基本要求",
+      "item_no": "3",
+      "clause_text": "医疗机构及科室应当明确各值班岗位职责、值班人员资质和人数。值班表应当在全院公开，值班表应当涵盖与患者诊疗相关的所有岗位和时间。",
+      "basis": "国卫医发〔2018〕8号 五、值班和交接班制度（二）3"
+    },
+    {
+      "clause_ref": "CS18-05-4",
+      "catalog_version": "CS2022.1",
+      "system_no": 5,
+      "system_name": "值班和交接班制度",
+      "level": "基本要求",
+      "item_no": "4",
+      "clause_text": "当值医务人员中必须有本机构执业的医务人员，非本机构执业医务人员不得单独值班。当值人员不得擅自离岗，休息时应当在指定的地点休息。",
+      "basis": "国卫医发〔2018〕8号 五、值班和交接班制度（二）4"
+    },
+    {
+      "clause_ref": "CS18-05-5",
+      "catalog_version": "CS2022.1",
+      "system_no": 5,
+      "system_name": "值班和交接班制度",
+      "level": "基本要求",
+      "item_no": "5",
+      "clause_text": "各级值班人员应当确保通讯畅通。",
+      "basis": "国卫医发〔2018〕8号 五、值班和交接班制度（二）5"
+    },
+    {
+      "clause_ref": "CS18-05-6",
+      "catalog_version": "CS2022.1",
+      "system_no": 5,
+      "system_name": "值班和交接班制度",
+      "level": "基本要求",
+      "item_no": "6",
+      "clause_text": "四级手术患者手术当日和急危重患者必须床旁交班。",
+      "basis": "国卫医发〔2018〕8号 五、值班和交接班制度（二）6"
+    },
+    {
+      "clause_ref": "CS18-05-7",
+      "catalog_version": "CS2022.1",
+      "system_no": 5,
+      "system_name": "值班和交接班制度",
+      "level": "基本要求",
+      "item_no": "7",
+      "clause_text": "值班期间所有的诊疗活动必须及时记入病历。",
+      "basis": "国卫医发〔2018〕8号 五、值班和交接班制度（二）7"
+    },
+    {
+      "clause_ref": "CS18-05-8",
+      "catalog_version": "CS2022.1",
+      "system_no": 5,
+      "system_name": "值班和交接班制度",
+      "level": "基本要求",
+      "item_no": "8",
+      "clause_text": "交接班内容应当专册记录，并由交班人员和接班人员共同签字确认。",
+      "basis": "国卫医发〔2018〕8号 五、值班和交接班制度（二）8"
+    },
+    {
+      "clause_ref": "CS18-06-1",
+      "catalog_version": "CS2022.1",
+      "system_no": 6,
+      "system_name": "疑难病例讨论制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "医疗机构及临床科室应当明确疑难病例的范围，包括但不限于出现以下情形的患者：没有明确诊断或诊疗方案难以确定、疾病在应有明确疗效的周期内未能达到预期疗效、非计划再次住院和非计划再次手术、出现可能危及生命或造成器官功能严重损害的并发症等。",
+      "basis": "国卫医发〔2018〕8号 六、疑难病例讨论制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-06-2",
+      "catalog_version": "CS2022.1",
+      "system_no": 6,
+      "system_name": "疑难病例讨论制度",
+      "level": "基本要求",
+      "item_no": "2",
+      "clause_text": "疑难病例均应由科室或医疗管理部门组织开展讨论。讨论原则上应由科主任主持，全科人员参加。必要时邀请相关科室人员或机构外人员参加。",
+      "basis": "国卫医发〔2018〕8号 六、疑难病例讨论制度（二）2"
+    },
+    {
+      "clause_ref": "CS18-06-3",
+      "catalog_version": "CS2022.1",
+      "system_no": 6,
+      "system_name": "疑难病例讨论制度",
+      "level": "基本要求",
+      "item_no": "3",
+      "clause_text": "医疗机构应统一疑难病例讨论记录的格式和模板。讨论内容应专册记录，主持人需审核并签字。讨论的结论应当记入病历。",
+      "basis": "国卫医发〔2018〕8号 六、疑难病例讨论制度（二）3"
+    },
+    {
+      "clause_ref": "CS18-06-4",
+      "catalog_version": "CS2022.1",
+      "system_no": 6,
+      "system_name": "疑难病例讨论制度",
+      "level": "基本要求",
+      "item_no": "4",
+      "clause_text": "参加疑难病例讨论成员中应当至少有2人具有主治及以上专业技术职务任职资格。",
+      "basis": "国卫医发〔2018〕8号 六、疑难病例讨论制度（二）4"
+    },
+    {
+      "clause_ref": "CS18-07-1",
+      "catalog_version": "CS2022.1",
+      "system_no": 7,
+      "system_name": "急危重患者抢救制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "医疗机构及临床科室应当明确急危重患者的范围，包括但不限于出现以下情形的患者：病情危重，不立即处置可能存在危及生命或出现重要脏器功能严重损害；生命体征不稳定并有恶化倾向等。",
+      "basis": "国卫医发〔2018〕8号 七、急危重患者抢救制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-07-2",
+      "catalog_version": "CS2022.1",
+      "system_no": 7,
+      "system_name": "急危重患者抢救制度",
+      "level": "基本要求",
+      "item_no": "2",
+      "clause_text": "医疗机构应当建立抢救资源配置与紧急调配的机制，确保各单元抢救设备和药品可用。建立绿色通道机制，确保急危重患者优先救治。医疗机构应当为非本机构诊疗范围内的急危重患者的转诊提供必要的帮助。",
+      "basis": "国卫医发〔2018〕8号 七、急危重患者抢救制度（二）2"
+    },
+    {
+      "clause_ref": "CS18-07-3",
+      "catalog_version": "CS2022.1",
+      "system_no": 7,
+      "system_name": "急危重患者抢救制度",
+      "level": "基本要求",
+      "item_no": "3",
+      "clause_text": "临床科室急危重患者的抢救，由现场级别和年资最高的医师主持。紧急情况下医务人员参与或主持急危重患者的抢救，不受其执业范围限制。",
+      "basis": "国卫医发〔2018〕8号 七、急危重患者抢救制度（二）3"
+    },
+    {
+      "clause_ref": "CS18-07-4",
+      "catalog_version": "CS2022.1",
+      "system_no": 7,
+      "system_name": "急危重患者抢救制度",
+      "level": "基本要求",
+      "item_no": "4",
+      "clause_text": "抢救完成后6小时内应当将抢救记录记入病历，记录时间应具体到分钟，主持抢救的人员应当审核并签字。",
+      "basis": "国卫医发〔2018〕8号 七、急危重患者抢救制度（二）4"
+    },
+    {
+      "clause_ref": "CS18-08-1",
+      "catalog_version": "CS2022.1",
+      "system_no": 8,
+      "system_name": "术前讨论制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "除以紧急抢救生命为目的的急诊手术外，所有住院患者手术必须实施术前讨论，术者必须参加。",
+      "basis": "国卫医发〔2018〕8号 八、术前讨论制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-08-2",
+      "catalog_version": "CS2022.1",
+      "system_no": 8,
+      "system_name": "术前讨论制度",
+      "level": "基本要求",
+      "item_no": "2",
+      "clause_text": "术前讨论的范围包括手术组讨论、医师团队讨论、病区内讨论和全科讨论。临床科室应当明确本科室开展的各级手术术前讨论的范围并经医疗管理部门审定。全科讨论应当由科主任或其授权的副主任主持，必要时邀请医疗管理部门和相关科室参加。患者手术涉及多学科或存在可能影响手术的合并症的，应当邀请相关科室参与讨论，或事先完成相关学科的会诊。",
+      "basis": "国卫医发〔2018〕8号 八、术前讨论制度（二）2"
+    },
+    {
+      "clause_ref": "CS18-08-3",
+      "catalog_version": "CS2022.1",
+      "system_no": 8,
+      "system_name": "术前讨论制度",
+      "level": "基本要求",
+      "item_no": "3",
+      "clause_text": "术前讨论完成后，方可开具手术医嘱，签署手术知情同意书。",
+      "basis": "国卫医发〔2018〕8号 八、术前讨论制度（二）3"
+    },
+    {
+      "clause_ref": "CS18-08-4",
+      "catalog_version": "CS2022.1",
+      "system_no": 8,
+      "system_name": "术前讨论制度",
+      "level": "基本要求",
+      "item_no": "4",
+      "clause_text": "术前讨论的结论应当记入病历。",
+      "basis": "国卫医发〔2018〕8号 八、术前讨论制度（二）4"
+    },
+    {
+      "clause_ref": "CS18-09-1",
+      "catalog_version": "CS2022.1",
+      "system_no": 9,
+      "system_name": "死亡病例讨论制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "死亡病例讨论原则上应当在患者死亡1周内完成。尸检病例在尸检报告出具后1周内必须再次讨论。",
+      "basis": "国卫医发〔2018〕8号 九、死亡病例讨论制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-09-2",
+      "catalog_version": "CS2022.1",
+      "system_no": 9,
+      "system_name": "死亡病例讨论制度",
+      "level": "基本要求",
+      "item_no": "2",
+      "clause_text": "死亡病例讨论应当在全科范围内进行，由科主任主持，必要时邀请医疗管理部门和相关科室参加。",
+      "basis": "国卫医发〔2018〕8号 九、死亡病例讨论制度（二）2"
+    },
+    {
+      "clause_ref": "CS18-09-3",
+      "catalog_version": "CS2022.1",
+      "system_no": 9,
+      "system_name": "死亡病例讨论制度",
+      "level": "基本要求",
+      "item_no": "3",
+      "clause_text": "死亡病例讨论情况应当按照本机构统一制定的模板进行专册记录，由主持人审核并签字。死亡病例讨论结果应当记入病历。",
+      "basis": "国卫医发〔2018〕8号 九、死亡病例讨论制度（二）3"
+    },
+    {
+      "clause_ref": "CS18-09-4",
+      "catalog_version": "CS2022.1",
+      "system_no": 9,
+      "system_name": "死亡病例讨论制度",
+      "level": "基本要求",
+      "item_no": "4",
+      "clause_text": "医疗机构应当及时对全部死亡病例进行汇总分析，并提出持续改进意见。",
+      "basis": "国卫医发〔2018〕8号 九、死亡病例讨论制度（二）4"
+    },
+    {
+      "clause_ref": "CS18-10-1",
+      "catalog_version": "CS2022.1",
+      "system_no": 10,
+      "system_name": "查对制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "医疗机构的查对制度应当涵盖患者身份识别、临床诊疗行为、设备设施运行和医疗环境安全等相关方面。",
+      "basis": "国卫医发〔2018〕8号 十、查对制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-10-2",
+      "catalog_version": "CS2022.1",
+      "system_no": 10,
+      "system_name": "查对制度",
+      "level": "基本要求",
+      "item_no": "2",
+      "clause_text": "每项医疗行为都必须查对患者身份。应当至少使用两种身份查对方式，严禁将床号作为身份查对的标识。为无名患者进行诊疗活动时，须双人核对。用电子设备辨别患者身份时，仍需口语化查对。",
+      "basis": "国卫医发〔2018〕8号 十、查对制度（二）2"
+    },
+    {
+      "clause_ref": "CS18-10-3",
+      "catalog_version": "CS2022.1",
+      "system_no": 10,
+      "system_name": "查对制度",
+      "level": "基本要求",
+      "item_no": "3",
+      "clause_text": "医疗器械、设施、药品、标本等查对要求按照国家有关规定和标准执行。",
+      "basis": "国卫医发〔2018〕8号 十、查对制度（二）3"
+    },
+    {
+      "clause_ref": "CS18-11-1",
+      "catalog_version": "CS2022.1",
+      "system_no": 11,
+      "system_name": "手术安全核查制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "医疗机构应当建立手术安全核查制度和标准化流程。",
+      "basis": "国卫医发〔2018〕8号 十一、手术安全核查制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-11-2",
+      "catalog_version": "CS2022.1",
+      "system_no": 11,
+      "system_name": "手术安全核查制度",
+      "level": "基本要求",
+      "item_no": "2",
+      "clause_text": "手术安全核查过程和内容按国家有关规定执行。",
+      "basis": "国卫医发〔2018〕8号 十一、手术安全核查制度（二）2"
+    },
+    {
+      "clause_ref": "CS18-11-3",
+      "catalog_version": "CS2022.1",
+      "system_no": 11,
+      "system_name": "手术安全核查制度",
+      "level": "基本要求",
+      "item_no": "3",
+      "clause_text": "手术安全核查表应当纳入病历。",
+      "basis": "国卫医发〔2018〕8号 十一、手术安全核查制度（二）3"
+    },
+    {
+      "clause_ref": "CS18-12-1",
+      "catalog_version": "CS2022.1",
+      "system_no": 12,
+      "system_name": "手术分级管理制度",
+      "level": "基本要求",
+      "item_no": "1",
+      "clause_text": "按照手术风险性和难易程度不同，手术分为四级。具体要求按照国家有关规定执行。",
+      "basis": "国卫医发〔2018〕8号 十二、手术分级管理制度（二）1"
+    },
+    {
+      "clause_ref": "CS18-12-2",
+      "catalog_version": "CS2022.1",
+      "system_no": 12,
+      "system_name": "手术分级管理制度",
+      "level": "基本要求",
+      "item_no": "2",
+      "clause_text": "医疗机构应当建立手术分级管理工作制度和手术分级管理目录。",
+      "basis": "国卫医发〔2018〕8号 十二、手术分级管理制度（二）2"
+    },
+    {
+      "clause_ref": "CS18-12-3",
+      "catalog_version": "CS2022.1",
+      "system_no": 12,
+      "system_name": "手术分级管理制度",
+      "level": "基本要求",
+      "item_no": "3",
+      "clause_text": "医疗机构应当建立手术分级授权管理机制，建立手术医师技术档案。",
+      "basis": "国卫医发〔2018〕8号 十二、手术分级管理制度（二）3"
+    },
+    {
+      "clause_ref": "CS18-12-4",
+      "catalog_version": "CS2022.1",
+      "system_no": 12,
+      "system_name": "手术分级管理制度",
+      "level": "基本要求",
+      "item_no": "4",
+      "clause_text": "医疗机构应当对手术医师能力进行定期评估，根据评估结果对手术权限进行动态调整。",
+      "basis": "国卫医发〔2018〕8号 十二、手术分级管理制度（二）4"
+    }
+  ]
+}

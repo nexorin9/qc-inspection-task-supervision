@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "source": "tests/gold/index.json（人工显式标注）",
+  "total": 130,
+  "sequence_count": 60,
+  "single_event_count": 70,
+  "negative_count": 67,
+  "negative_ratio": 0.5154,
+  "abstain_count": 4,
+  "abstain_ratio": 0.0308,
+  "unhandled_count": 13,
+  "disagreement_count": 3,
+  "by_kind": {
+    "sequence": {
+      "total": 60,
+      "negative": 29
+    },
+    "single_event": {
+      "total": 70,
+      "negative": 38
+    }
+  },
+  "by_rule": {
+    "G1": 5,
+    "G5": 14,
+    "G6": 97,
+    "G7": 10,
+    "G8": 4
+  },
+  "by_group": {
+    "正向-乱序重放": 8,
+    "正向-单事件关闭": 4,
+    "正向-单事件回报": 8,
+    "正向-单事件复核": 6,
+    "正向-单事件撤回": 2,
+    "正向-单事件派发": 10,
+    "正向-幂等去重": 6,
+    "正向-撤回后重派": 4,
+    "正向-正常闭环": 4,
+    "正向-逾期派生": 8,
+    "负向-应判不出/口径缺失或落后": 2,
+    "负向-应判不出/口径缺失或领先": 2,
+    "负向-应判不出/未知topic": 9,
+    "负向-应判不出/跨批次同编号": 4,
+    "负向-应判错/关闭后回报": 5,
+    "负向-应判错/已关闭已逾期互斥": 4,
+    "负向-应判错/缺回报先复核": 7,
+    "负向-应判错/缺复核先关闭": 6,
+    "负向-应判错/缺条款依据": 5,
+    "负向-应判错/缺派发先回报": 9,
+    "负向-应判错/重复关闭": 4,
+    "负向-应判错/非法跃迁": 10,
+    "难例-标注人分歧": 3
+  },
+  "by_expected_verdict": {
+    "不可处理": 13,
+    "已下发": 11,
+    "已关闭": 30,
+    "已撤回": 4,
+    "已派发": 28,
+    "已逾期": 10,
+    "待复核": 8,
+    "执行中": 22,
+    "拒判": 4
+  },
+  "thresholds": {
+    "min_sequences": 50,
+    "min_single_events": 60,
+    "min_negative_ratio": 0.5,
+    "max_abstain_ratio": 0.05
+  },
+  "checks": {
+    "sequence_count_ok": true,
+    "single_event_count_ok": true,
+    "negative_ratio_ok": true,
+    "abstain_ratio_ok": true
+  }
+}
